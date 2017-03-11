@@ -1,4 +1,4 @@
-If you want to install a development version, you just have to increase the build number storing this file in a directory.
+If you want to install a development version, you just have to increase the build number storing the meta.yaml file in a directory. The only lines changed to the origin is where are the source is located and the build number.
 
 Then change to that directory and type
 
@@ -13,6 +13,7 @@ conda install --use-local mss
 ```
 
 
+Example meta.yaml, based on 1.4 development
 
 ```
 #!yaml
