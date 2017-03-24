@@ -2,7 +2,9 @@
 
 Work in progress for 1.4.0 see issue tracker
 
+Feature Freeze likly 31.3.
+
 ## 1.3 ##
 
-1.3.3 likly will be released 15. March
+1.3.3 released March, 20
  * bug fixes only
