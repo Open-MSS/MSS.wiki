@@ -2,3 +2,4 @@
 * http://nuclearsquid.com/writings/git-tricks-tips-workflows/
 * http://www.marinamele.com/2014/07/git-tutorial-create-a-repository-commit-git-branches-and-bitbucket.html
 * https://git-scm.com/book/de/v1/Git-Branching-Einfaches-Branching-und-Merging
+* http://pythontesting.net/framework/pytest/pytest-fixtures-nuts-bolts
