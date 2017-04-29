@@ -4,3 +4,4 @@
 * https://git-scm.com/book/de/v1/Git-Branching-Einfaches-Branching-und-Merging
 * http://pythontesting.net/framework/pytest/pytest-fixtures-nuts-bolts
 * [When to use assert](https://mail.python.org/pipermail/python-list/2013-November/660568.html)
+* https://github.com/web2py/pydal/wiki/Write-py2py3-compatible-code
