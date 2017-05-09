@@ -6,3 +6,4 @@
 * [When to use assert](https://mail.python.org/pipermail/python-list/2013-November/660568.html)
 * https://github.com/web2py/pydal/wiki/Write-py2py3-compatible-code
 * [pin dependencies when building a package](https://github.com/conda/conda-build/pull/741)
+* https://caremad.io/posts/2013/07/setup-vs-requirement/
