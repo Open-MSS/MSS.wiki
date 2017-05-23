@@ -10,7 +10,8 @@ Feature Freeze likly 31.3.
 
 released 2017-04-01
 
-1.4.1 planned for 2017-05-22
+1.4.1 released on May, 23
+ * bug fixes only
 
 
 ## 1.3 ##
