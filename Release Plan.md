@@ -1,5 +1,7 @@
 ## 1.5 ##
-planned for mid june
+ * released 2017-06-22
+
+
 
 
 ## 1.4 ##
