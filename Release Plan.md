@@ -1,5 +1,5 @@
 ## 1.6 ##
-planned
+ * released 2017-09-06
 
 ## 1.5 ##
  * released 2017-06-22
