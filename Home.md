@@ -3,12 +3,14 @@
 The Mission Support System is well documented at
 http://www.geosci-model-dev.net/5/55/2012/gmd-5-55-2012.pdf
 
+#Important notes will be sent to#
+
 ## MSS Mailing list: ##
 Please subscribe to
 https://lists.fz-juelich.de/mailman/listinfo/mss-info
 
-
-
+## Twitter ##
+https://twitter.com/TheMSSystem
 
 ----------------
 
