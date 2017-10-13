@@ -2,6 +2,7 @@
  * released 2017-09-06
  * 1.6.1 released 2017-09-10
  * 1.6.2 released 2017-09-22
+ * 1.6.3 released 2017-10-13
 
 ## 1.5 ##
  * released 2017-06-22
