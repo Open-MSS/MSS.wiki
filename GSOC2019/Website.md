@@ -1,6 +1,6 @@
 ##* [Mission Support System’s Documentation](https://mss.readthedocs.io/en/stable)
 
-https://mss.readthedocs.io/en/stable/_static/mss-logo.png
+(https://mss.readthedocs.io/en/stable/_static/mss-logo.png)
 
 About MSS- Mission Support System
 ---------------------------------
@@ -26,4 +26,4 @@ The usage of MSS already is supported by several Open Web Service (OWS) data pro
 MSS is used mainly by scientists of various institutions involved in scientific aircraft based missions, including universities and the German research institutions DLR, KIT, and Forschungszentrum Jülich.
 
 
-Getting started: https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Getting Started
+[Getting started](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Getting Started)
