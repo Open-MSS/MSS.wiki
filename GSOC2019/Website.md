@@ -6,7 +6,7 @@ About MSS- Mission Support System
 ---------------------------------
 
 The Mission Support System (MSS) is a software that was written by scientists in the field of atmospheric science. The purpose was  to have a tool that simplifies the process for planning a scientific flight in which 
-parameters of the atmosphere are measured.  The research aircrafts typically carry a comprehensive scientific payload comprised of data aquisition instruments by different companies and research institutions. The measurement of relevant parameters, that are the chemical composition of trace gases, temperature or aerosol particle characteristics are needed to improve the scientific understanding of the processes in the atmosphere. This is of significant importance for the understanding for example of climate change of the recovery of the ozone hole.
+parameters of the atmosphere are measured.  The research aircrafts typically carry a comprehensive scientific payload comprised of data aquisition instruments by different companies and research institutions. The measurement of relevant parameters, for example the chemical composition of trace gases, temperature or aerosol particle characteristics, are needed to improve the scientific understanding of the processes in the atmosphere. This is of significant importance for the understanding for example of climate change or the recovery of the ozone hole.
 
 Typically, scientific research flights are conducted to answer different scientific questions. Forecasts of
 relevant parameters by a model simulation for a specific location give hints where to fly, to answer the
