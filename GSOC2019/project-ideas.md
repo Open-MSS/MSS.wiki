@@ -8,3 +8,6 @@
 
 
  * [Update geographical plotting routines](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Update%20geographical%20plotting%20routines)
+
+
+Please follow the [Instructions](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Instructions) filing your application
