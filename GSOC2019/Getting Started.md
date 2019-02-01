@@ -7,7 +7,7 @@
 -   Are there any unusual libraries/applications that need to be
     installed first?
 
-    We are based on anaconda3 and conda-forge.
+    We are based on [anaconda3](https://www.anaconda.com/distribution/] and [conda-forge](https://conda-forge.org/).
 
 
 -   What type of source control do you use? (include links to help and
