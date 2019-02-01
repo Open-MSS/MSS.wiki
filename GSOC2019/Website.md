@@ -1,8 +1,6 @@
-##* [Mission Support System’s Documentation](https://mss.readthedocs.io/en/stable)
-
 (https://mss.readthedocs.io/en/stable/_static/mss-logo.png)
 
-About MSS- Mission Support System
+About the Mission Support System (MSS)
 ---------------------------------
 
 The Mission Support System (MSS) is a software that was written by scientists in the field of atmospheric science. The purpose was  to have a tool that simplifies the process for planning a scientific flight in which 
@@ -21,9 +19,9 @@ In detail, this software helps to review a big amount of meteorological and mode
 MSS is a client/server application written in the language **Python**. This is used to create flight plans and discuss these with pilots of research aircraft. The flight path is designed by local and remote scientists based on meteorologic forecast data on the QT5 MSS gui application.
 A [publication by Rautenhaus et al.](http://www.geosci-model-dev.net/5/55/2012/gmd-5-55-2012.pdf) summarizes the principle of this software.
 
-The usage of MSS already is supported by several Open Web Service (OWS) data providers. The architecture of the software package enables its use in countries with a poor internet connection. For our atmospheric measurements, one often has to go to remote regions that lack high speed internet. Improving the software will improve the quality of the research flights and will also enable its use for other scientific areas, e.g. planning of ship routes
+The MSS software includes a template for a Webmap server providing own model data, but it can also connect to several Open Web Service (OWS) data providers. The architecture of the software package enables its use in countries with a poor internet connection. For our atmospheric measurements, one often has to go to remote regions that lack high speed internet.
 
-MSS is used mainly by scientists of various institutions involved in scientific aircraft based missions, including universities and the German research institutions DLR, KIT, and Forschungszentrum Jülich.
+MSS is developed and used mainly by scientists of various institutions involved in scientific aircraft based missions, including universities and the German research institutions DLR, KIT, and Forschungszentrum Jülich. Improving the software will improve the quality of the research flights and will also enable its use for other scientific areas, e.g. planning of ship routes
 
-
+[Mission Support System’s Documentation](https://mss.readthedocs.io/en/stable)
 [Getting started](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Getting Started)
