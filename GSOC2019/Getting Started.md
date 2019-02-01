@@ -10,8 +10,7 @@
     We are based on [anaconda3](https://www.anaconda.com/distribution/) and [conda-forge](https://conda-forge.org/).
 
 
--   What type of source control do you use? (include links to help and
-    setup guides!)
+-   What type of source control do you use? 
     
     
     * We use git on bitbucket
