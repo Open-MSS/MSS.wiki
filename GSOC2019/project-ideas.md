@@ -10,4 +10,9 @@
  * [Update geographical plotting routines](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Update%20geographical%20plotting%20routines)
 
 
+## Your own idea
+
+The above projects are just suggestions --- it is also very good to suggest a project idea of your own if you have something in mind that you want to do. Ask people on the [mailing list](https://lists.fz-juelich.de/mailman/listinfo/mss-info) for suggestions in this case.
+
+
 Please follow the [Instructions](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Instructions) filing your application
