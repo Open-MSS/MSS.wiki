@@ -18,7 +18,6 @@ In detail, this software helps to review a big amount of meteorological and mode
 
 MSS is a client/server application written in the language **Python**. This is used to create flight plans and discuss these with pilots of research aircraft. The flight path is designed by local and remote scientists based on meteorologic forecast data on the QT5 MSS gui application.
 A [publication by Rautenhaus et al.](http://www.geosci-model-dev.net/5/55/2012/gmd-5-55-2012.pdf) summarizes the principle of this software.
-
 The MSS software includes a template for a Webmap server providing own model data, but it can also connect to several Open Web Service (OWS) data providers. The architecture of the software package enables its use in countries with a poor internet connection. For our atmospheric measurements, one often has to go to remote regions that lack high speed internet.
 
 MSS is developed and used mainly by scientists of various institutions involved in scientific aircraft based missions, including universities and the German research institutions DLR, KIT, and Forschungszentrum Jülich. Improving the software will improve the quality of the research flights and will also enable its use for other scientific areas, e.g. planning of ship routes
