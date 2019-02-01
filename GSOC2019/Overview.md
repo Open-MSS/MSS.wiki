@@ -24,3 +24,4 @@ MSS is developed and used mainly by scientists of various institutions involved 
 
  * [Mission Support System’s Documentation](https://mss.readthedocs.io/en/stable)
  * [Getting started](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Getting Started)
+ * [Project ideas](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/project-ideas)
