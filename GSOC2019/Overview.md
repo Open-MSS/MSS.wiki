@@ -1,4 +1,5 @@
-(https://mss.readthedocs.io/en/stable/_static/mss-logo.png)
+!(https://mss.readthedocs.io/en/stable/_static/mss-logo.png "MSS logo"))
+ 
 
 About the Mission Support System (MSS)
 ---------------------------------
