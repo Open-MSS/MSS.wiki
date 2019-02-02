@@ -3,6 +3,11 @@
  * [Support of multiple Web Mapping Service layers](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Support%20of%20multiple%20Web%20Mapping%20Service%20layers)
 
 
+## Defficulty level: Medium
+
+ * [multiple flightpathes and views](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/multiple%20flightpathes%20and%20views)
+
+
 ## Difficulty level: Easy
 
 
