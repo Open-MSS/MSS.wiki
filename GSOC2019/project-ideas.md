@@ -5,14 +5,12 @@
  * [callaborative changing a flightpath](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/collaborative%20changing%20a%20flightpath)
 
 
-## Defficulty level: Medium
+## Difficulty level: Medium
 
  * [multiple flightpathes and views](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/multiple%20flightpathes%20and%20views)
-
+ * [metpy integration](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/metpy%20integration)
 
 ## Difficulty level: Easy
-
-
 
  * [Update geographical plotting routines](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Update%20geographical%20plotting%20routines)
 
