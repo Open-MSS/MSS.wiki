@@ -2,7 +2,7 @@
 
  * [Support of multiple Web Mapping Service layers](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Support%20of%20multiple%20Web%20Mapping%20Service%20layers)
 
- * [callaborative changing a flightpath](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/collaborative%20changing%20a%20flightpath)
+ * [callaborative changing a flight path](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/collaborative%20changing%20a%20flight%20path)
 
 
 ## Difficulty level: Medium
