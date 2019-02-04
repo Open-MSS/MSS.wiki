@@ -15,7 +15,7 @@
     
 -   **Skills**: Python, QT, UI programming, Git,
 
--   **Difficulty level**: Hard
+-   **Difficulty level**: Medium
 
 -   **Related Readings/Links**:
 
