@@ -7,7 +7,7 @@
 
 ## Difficulty level: Medium
 
- * [multiple flightpaths and views](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/multiple%20flightpaths%20and%20views)
+// * [multiple flightpaths and views](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/multiple%20flight%20paths%20and%20views)
  * [metpy integration](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/metpy%20integration)
 
 ## Difficulty level: Easy
