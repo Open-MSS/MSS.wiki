@@ -5,8 +5,8 @@ http://www.geosci-model-dev.net/5/55/2012/gmd-5-55-2012.pdf
 
 # GSOC 2019 Project Ideas
 
-[Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview)
-[Project Ideas](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/project-ideas)
+* [Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview)
+* [Project Ideas](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/project-ideas)
 
 #Important notes will be sent to#
 
