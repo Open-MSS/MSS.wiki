@@ -1,17 +1,16 @@
-### multiple flight paths and views
+### View Restoring and Automated Plotting
 
 -   **Project description**:
 
     The PyQT Gui of the MSS client can currently handle different views by one flight path. This means ones a new flight path is loaded and activated all views change to this flight path. 
 
-    This project should enable by configuration the organisation of views based on a flight path. So that we can have many different views for one flight path and many other views for another flight path. The setup of these views also should be stored to the users config.json file in a subsection and sharing should be possible. Ideally on load of a configuration all views got initialized by
-    the stored information
+    MSS shopuld allow for storing and restoring the view configuration of multiple windows. A meschanism for keeping all views synchronized shall be implemented. Lastly, these views shall be automatically saved into serveral properly named files. This will simplify the updating of meteorological standard plots each day, when the forecast data has updated.
 
     This necessarily involves a redesign of the PyQT based user interface and the creation of automated testcases for this.
 
 -   **Skills**: Python, QT, UI programming, Git
 
--   **Difficulty level**: Medium
+-   **Difficulty level**: Hard
 
 -   **Related Readings/Links**:
 
