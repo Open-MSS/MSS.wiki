@@ -1,18 +1,18 @@
 ## Difficulty level: Hard
 
- * [Support of multiple Web Mapping Service layers](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Support%20of%20multiple%20Web%20Mapping%20Service%20layers)
+ * [Support of Multiple Web Mapping Service Layers](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Support%20of%20multiple%20Web%20Mapping%20Service%20layers)
 
- * [Collaborative editing of flight paths](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/collaborative%20changing%20a%20flight%20path)
-
+ * [View Restoring and Automated Plotting](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/multiple%20flight%20paths%20and%20views)
 
 ## Difficulty level: Medium
 
- * [view restoring and automated plotting](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/multiple%20flight%20paths%20and%20views)
- * [metpy integration](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/metpy%20integration)
+ * [Collaborative Editing of Flight Paths](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/collaborative%20changing%20a%20flight%20path)
+
+ * [metpy Integration](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/metpy%20integration)
 
 ## Difficulty level: Easy
 
- * [Update geographical plotting routines](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Update%20geographical%20plotting%20routines)
+ * [Update Geographical Plotting Routines](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Update%20geographical%20plotting%20routines)
 
 
 ## Your own idea
