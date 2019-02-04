@@ -1,4 +1,5 @@
-### 1. Collaborative Editing of a Flight path
+Collaborative Editing of a Flight path
+=========================================
 
 
 -   **Project description**:
