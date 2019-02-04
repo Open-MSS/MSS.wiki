@@ -1,4 +1,4 @@
-### 1. Update collaborative a flightpath
+### 1. Collaborative Editing of a Flightpath
 
 
 -   **Project description**:
