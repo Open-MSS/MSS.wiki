@@ -1,4 +1,4 @@
-### multiple flightpathes and views
+### multiple flight paths and views
 
 -   **Project description**:
 
