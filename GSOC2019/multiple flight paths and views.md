@@ -1,4 +1,4 @@
-### View Restoring and Automated Plotting
+# Your title here... #### View Restoring and Automated Plotting
 
 -   **Project description**:
 
