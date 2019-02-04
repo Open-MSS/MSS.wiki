@@ -1,4 +1,4 @@
-### 1. Update geographical plotting routines
+# Update geographical plotting routines
 
 
 -   **Project description**:
