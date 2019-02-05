@@ -1,4 +1,4 @@
-Slack: [https://mss-devel.slack.com](https://mss-devel.slack.com) (by invitation)
+Slack: [https://mss-devel.slack.com](https://mss-devel.slack.com) (invitation on request by email)
     
 
 
