@@ -25,10 +25,15 @@
     * MSS Development Guidelines
     https://mss.readthedocs.io/en/stable/development.html
     
+-   Which branch have I to use?
+
+    We have two branches in the project. 
+     * stable is meant for bugfixes only of the current major release.
+     * develop is for all kind of development. This is the branch which is used for new features and API changes. develop should always be in a functional state. If you work on something you make a new branch based on develop in your repository.
     
 -   What's the process for submitting your first bug fix?
 
-    We like to have a fork of the project, creating a branch based on the development branch, claiming an issue, working on that issue, talking about that, sending a pull request
+    We like to have a fork of the project, creating a branch based on the develop branch, claiming an issue, working on that issue, talking about that, sending a pull request
 
 
 -   Where should students look to find easy bugs to try out?
