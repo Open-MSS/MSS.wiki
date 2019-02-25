@@ -28,6 +28,7 @@
 -   Which branch have I to use?
 
     We have two branches in the project. 
+
       * stable is meant for bugfixes only of the current major release.
       * develop is for all kind of development. This is the branch which is used for new features and API changes. develop should always be in a functional state. If you work on something you make a new branch based on develop in your repository.
     
