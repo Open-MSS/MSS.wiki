@@ -9,5 +9,6 @@
 * https://bitbucket.org/wxmetvis/mss/issues/204/server-not-wms-compliant-for-non-existing
 
 ### Features ####
-* https://bitbucket.org/wxmetvis/mss/issues/319/rename-_tests-utilspy
+* https://bitbucket.org/wxmetvis/mss/issues/319/rename-_tests-utilspy (worked on by shiv)
 * https://bitbucket.org/wxmetvis/mss/issues/325/refactor-replace-pickle-files-by-qsettings
+* https://bitbucket.org/wxmetvis/mss/issues/382/refactor-for-python-3-only-first-step
