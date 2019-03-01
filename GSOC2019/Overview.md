@@ -14,6 +14,7 @@ altitude and range, ambient temperature, flight permissions in different flight 
 aircraft traffic routes. 
 
 ![Bildschirmfoto von »2019-02-26 06-38-35«.png](https://bitbucket.org/repo/MBp6Xa/images/1206685021-Bildschirmfoto%20von%20%C2%BB2019-02-26%2006-38-35%C2%AB.png)
+![wise12_overview_a.png](https://bitbucket.org/repo/MBp6Xa/images/645240775-wise12_overview_a.png)
 
 MSS helps to optimize the scientific outcome of the research flights by displaying the planned flight route and the corresponding model parameters in the same platform for many discussed options. It does therefore reduce somehow the amount of flight hours that is needed to answer a scientific question and thus saves in the end taxpayers money.
 In detail, this software helps to review a big amount of meteorological and model data by viewing the forecasted parameters of interest along possible regions of a proposed flight path. Data and possible flight paths can be displayed on a horizontal view (map projection) or on a vertical view (along the proposed flight path). Flight paths can be constructed and modified on these views. Exchange through a waypoint table is also possible.
