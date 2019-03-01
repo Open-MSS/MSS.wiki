@@ -13,7 +13,6 @@ scientific questions by measurements. A lot of other conditions apply to researc
 altitude and range, ambient temperature, flight permissions in different flight information regions and
 aircraft traffic routes. 
 
-![Bildschirmfoto von »2019-02-26 06-38-35«.png](https://bitbucket.org/repo/MBp6Xa/images/1206685021-Bildschirmfoto%20von%20%C2%BB2019-02-26%2006-38-35%C2%AB.png)
 ![wise12_overview_a.png](https://bitbucket.org/repo/MBp6Xa/images/645240775-wise12_overview_a.png)
 
 MSS helps to optimize the scientific outcome of the research flights by displaying the planned flight route and the corresponding model parameters in the same platform for many discussed options. It does therefore reduce somehow the amount of flight hours that is needed to answer a scientific question and thus saves in the end taxpayers money.
