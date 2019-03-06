@@ -2,7 +2,7 @@
 
 
 ### Bugs ###
-
+* https://bitbucket.org/wxmetvis/mss/issues/384/change-comments-for-function
 * https://bitbucket.org/wxmetvis/mss/issues/379/support-of-vertical-cross-sections-beyond
 * https://bitbucket.org/wxmetvis/mss/issues/273/new-get-capabilty-request-did-not-block
 * https://bitbucket.org/wxmetvis/mss/issues/252/flightlevels-in-sideview-potentially
