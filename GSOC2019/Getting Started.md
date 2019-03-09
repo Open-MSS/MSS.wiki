@@ -40,3 +40,5 @@
 -   Where should students look to find easy bugs to try out?
 
     [Issues to start with](https://bitbucket.org/wxmetvis/mss/wiki/issues%20to%20start%20with)
+
+Back to [Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview)
