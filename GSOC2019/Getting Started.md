@@ -17,6 +17,7 @@
 
       * After you installed by conda-forge all mss dependencies by *conda install mss* uninstall mss from your env (`conda remove mss`).
       * `conda install isodate`
+      * update matplotlib > 3.0.0
       * Add the path of your development mss directory to $PYTHONPATH 
       * Verify by `pytest` in your mss directory that tests are executed
       * `python /mss/mslib/mswms/demodata.py` (see output on screen)
