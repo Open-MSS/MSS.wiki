@@ -20,9 +20,9 @@
       * update matplotlib > 3.0.0
       * Add the path of your development mss directory to $PYTHONPATH 
       * Verify by `pytest` in your mss directory that tests are executed
-      * `python /mss/mslib/mswms/demodata.py` (see output on screen)
-      * `python /mss/mslib/mswms/mswms.py`
-      * `python /mss/mslib/msui/mss_pyui.py`
+      * `python workspace/mss/mslib/mswms/demodata.py` (see output on screen)
+      * `python workspace/mss/mslib/mswms/mswms.py`
+      * `python workspace/mss/mslib/msui/mss_pyui.py`
  
      
 
