@@ -9,6 +9,21 @@
 
     We are based on [anaconda3](https://www.anaconda.com/distribution/) and [conda-forge](https://conda-forge.org/). The next upcoming major release is based on python 3. The current stable works with python 2 and python 3. All development is done with python 3.
 
+    On linux install `xvfb`. This is used to run tests on a virtual display.  
+
+-   How do I have to setup my environment?
+    
+    Dependent on the IDE there are differences, we try to describe this for anycase.
+
+      * After you installed by conda-forge all mss dependencies by *conda install mss* uninstall mss from your env (`conda remove mss`).
+      * `conda install isodate`
+      * Add the path of your development mss directory to $PYTHONPATH 
+      * Verify by `pytest` in your mss directory that tests are executed
+      * `python /mss/mslib/mswms/demodata.py` (see output on screen)
+      * `python /mss/mslib/mswms/mswms.py`
+      * `python /mss/mslib/msui/mss_pyui.py`
+ 
+     
 
 -   What type of source control do you use? 
     
