@@ -3,7 +3,7 @@ Common Template for mmodules.
 If an author has done significant a majority of codelines added he can add himself additional with a further copyright line. 
 
 
-The AURHORS file is sorted by first name.
+The AUTHORS file is sorted by first name.
 
 Example:
 
