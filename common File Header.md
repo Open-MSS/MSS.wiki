@@ -1,11 +1,11 @@
-Einheitlicher Header. 
+Common Template for mmodules. 
 
-Hat ein Autor herausragend viel an einem Modul gearbeitet wird dies explizit mit einer weiteren copyright Zeile hervorgehoben.
-
-Das AUTHORS file stellen wir auf alphabetisch um.
+If an author has done significant a majority of codelines added he can add himself additional with a further copyright line. 
 
 
-Beispiel
+The AURHORS file is sorted by first name.
+
+Example:
 
 ```
 #!python
