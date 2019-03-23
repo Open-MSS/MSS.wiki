@@ -1,4 +1,4 @@
-Vorschlag, einheitlicher Header. 
+Einheitlicher Header. 
 
 Hat ein Autor herausragend viel an einem Modul gearbeitet wird dies explizit mit einer weiteren copyright Zeile hervorgehoben.
 
