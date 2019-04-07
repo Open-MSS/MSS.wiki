@@ -2,8 +2,8 @@
 
 
 ### Bugs ###
-* https://bitbucket.org/wxmetvis/mss/issues/384/change-comments-for-function
-* https://bitbucket.org/wxmetvis/mss/issues/379/support-of-vertical-cross-sections-beyond
+* ~~https://bitbucket.org/wxmetvis/mss/issues/384/change-comments-for-function~~ (solved by Anveshan Lal)
+* ~~https://bitbucket.org/wxmetvis/mss/issues/379/support-of-vertical-cross-sections-beyond~~ (solved by Anveshan Lal)
 * https://bitbucket.org/wxmetvis/mss/issues/273/new-get-capabilty-request-did-not-block
 * https://bitbucket.org/wxmetvis/mss/issues/252/flightlevels-in-sideview-potentially
 * https://bitbucket.org/wxmetvis/mss/issues/204/server-not-wms-compliant-for-non-existing
