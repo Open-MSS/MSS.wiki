@@ -4,7 +4,7 @@ The Mission Support System is well documented at
 http://www.geosci-model-dev.net/5/55/2012/gmd-5-55-2012.pdf
 
 # GSOC 2019 Projects 
-* [Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview)
+[Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview) about the Mission Support System
 
 [Two Projects](https://summerofcode.withgoogle.com/organizations/6017901476184064/?sp-page=2) become selected:
 
