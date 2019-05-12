@@ -7,6 +7,7 @@ http://www.geosci-model-dev.net/5/55/2012/gmd-5-55-2012.pdf
 * [Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview)
 
 [Two Projects](https://summerofcode.withgoogle.com/organizations/6017901476184064/?sp-page=2) become selected:
+
  * Anveshan Lal: Updating Geographical Plotting Routines
  * Shivashis Padhi: Collaborative editing of flight path in real-time
 
