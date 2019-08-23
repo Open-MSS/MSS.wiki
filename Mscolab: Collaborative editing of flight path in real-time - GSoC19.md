@@ -6,7 +6,7 @@
 
 [Project link on GSoC](https://summerofcode.withgoogle.com/projects/#5142931374080000)
 
-[Development blogs on Python-GSoC's platform](https://blogs.python-gsoc.org/en/plant99s-blog/)
+[Development blogs on PSF-GSoC's platform](https://blogs.python-gsoc.org/en/plant99s-blog/)
 
 ### Abstract ###
 
@@ -14,17 +14,19 @@ Mission Support System is a flight planning software which a researcher can use 
 
 I propose a solution to this problem, the development of Mscolab which stands for "Mission Support Collaboration". mscolab server would facilitate real-time, collaborated editing of flight-paths by authorized users. By design, it will also provide a chat facility for the users who are collaborating on the project. Its UI would be a part of msui, the core User Interface module of mss. It would additionally provide insights about temporal changes related to waypoints and the users who created them, for analytics purpose. mscolab-server will be a standalone server built with Python, Flask, and python-socketio.
 
+Full proposal can be viewed [here](https://docs.google.com/document/d/1m3WYNbzC0HfRfyPLsABFntyXNTw5u_nugqgJnqVMXzk/edit?usp=sharing).
+
 ### Documentation ###
 
 User documentation can be found [here](https://docs.google.com/document/d/1TKanCW7kgNS9Qy1pQZd_Ovt8zZ6tH2RkOJkl2nM1qvs/edit?usp=sharing).
 
 Developer documentation, containing design of mscolab can be found [here](https://docs.google.com/document/d/1TKanCW7kgNS9Qy1pQZd_Ovt8zZ6tH2RkOJkl2nM1qvs/edit?usp=sharing).
 
-Both the documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.io/) when mscolab is prepared for deployment.
+Both the documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.io/) when mscolab is prepared for a stable release with mss.
 
 ### Development ###
 
-[This](#) is a Pull Request to mscolab's `develop` branch containing commits I made during GSoC-19(except [f3b94a5](https://bitbucket.org/wxmetvis/mss/commits/569343813e22ded8611763cc063c00b7d823d25c), and [f5e740b](https://bitbucket.org/wxmetvis/mss/commits/c7bc7dc1c8671807362dec9e15a2fdeaeb3d5178)).
+[This](#) is a Pull Request to mscolab's `develop` branch containing commits I made during GSoC-19(except [f3b94a5](https://bitbucket.org/wxmetvis/mss/commits/569343813e22ded8611763cc063c00b7d823d25c), and [f5e740b](https://bitbucket.org/wxmetvis/mss/commits/c7bc7dc1c8671807362dec9e15a2fdeaeb3d5178), both were made by Reimar).
 
 Apart from that, following is a list of PRs with links against the idea of the PR.
 
