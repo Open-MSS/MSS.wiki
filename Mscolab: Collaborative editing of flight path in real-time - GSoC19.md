@@ -61,7 +61,7 @@ After first release, and some feedback by MSS' users, mscolab is planned to be d
 
 If mscolab is used as primary use-case of MSS, file storage can be scrapped and flightpath can be modelled as collection of waypoints. This can be used to derive and display insights of changes made by users to individual waypoints.
 
-If mscolab is funded commercially, dedicated servers can be used to create portable on-demand instances like [Google Colab](https://colab.research.google.com).
+If mscolab is funded commercially, dedicated servers can be used to create portable on-demand instances like Google Colab/AWS.
 
 ### Demonstration ###
 
