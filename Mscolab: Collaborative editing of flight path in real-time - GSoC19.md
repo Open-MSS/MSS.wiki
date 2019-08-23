@@ -41,17 +41,29 @@ Apart from that, following is a list of PRs with links against the idea of the P
 |Project Window|https://bitbucket.org/wxmetvis/mss/pull-requests/674|
 |Undo/redo feature|https://bitbucket.org/wxmetvis/mss/pull-requests/675|
 |Refactor demodata setup, improve UX|https://bitbucket.org/wxmetvis/mss/pull-requests/677/|
+|Improve UX - 2|https://bitbucket.org/wxmetvis/mss/pull-requests/678/refactoring/commits|
 |Fix bugs, make more features of mscolab real-time|https://bitbucket.org/wxmetvis/mss/pull-requests/686/ |
 
-**Note:** Code blocks marked `# ToDo` has been marked as prospective places, code can be improved or refactored in future.
+**Note:** Code blocks marked `# ToDo` has been identified as prospective places where code can be improved or refactored in future.
 
 ### Further steps and future scope ###
 
-Description
+Mscolab has undergone significant portion of development for its first release. I'm really glad that the design I proposed, successfully got implemented with very minor modifications. Before its first release the module has to go through the following steps:
+
+1. tests for advanced features like realtime UI change with permission change, etc. are yet to be created.
+2. non-autosave model usage is yet to be developed.
+3. An UI can be made to view previous/later version of a file during a 'change'(implemented as commits)
+4. Like checkout, `git revert` can also be implemented to undo change by a single commit.
+
+After first release, and some feedback by MSS' users, mscolab is planned to be developed furthermore according to need.
+
+If mscolab is used as primary use-case of MSS, file storage can be scrapped and flightpath can be modelled as collection of waypoints. This can be used to derive and display insights of changes made by users to individual waypoints.
+
+If mscolab is funded commercially, dedicated servers can be used to create portable on-demand instances like [Google Colab](https://colab.research.google.com).
 
 ### Demonstration ###
 
-Demonstration
+A demo video covering important features of mscolab is demonstrated [here](https://youtu.be/lFKOk5FYLOU).
 
 ### Acnowledgement ###
 
