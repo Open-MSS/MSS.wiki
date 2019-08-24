@@ -65,7 +65,7 @@ If mscolab is funded commercially, dedicated servers can be used to create porta
 
 ### Demonstration ###
 
-A demo video covering important features of mscolab is demonstrated [here](https://youtu.be/lFKOk5FYLOU).
+A demo video covering important features of mscolab can be viewed [here](https://youtu.be/lFKOk5FYLOU).
 
 ### Acnowledgement ###
 
