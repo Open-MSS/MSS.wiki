@@ -48,6 +48,16 @@ Apart from that, following is a list of PRs with links against the idea of the P
 
 **Note:** Code blocks marked `# ToDo` has been identified as prospective places where code can be improved or refactored in future.
 
+### Result ###
+
+1. Users of msui can now collboratively work on flightpaths.
+2. Different access levels per project i.e admin, creator, collaborator, viewer.
+3. Realtime updates of change in flightpath, new project, newly assigned permission, update in permission.
+4. Exporting `ftml` files or creating project by importing `ftml` files, thus creating a smooth transition for users moving to mscolab from msui.
+4. Different modes(autosave, non-autosave) to work on project.
+5. Chat feature to discuss about waypoints to be added.
+6. Undo feature to checkout to any state the project was in the past.
+
 ### Further steps and future scope ###
 
 Mscolab has undergone significant portion of development for its first release. I'm really glad that the design I proposed, successfully got implemented with very minor modifications. Before its first release the module has to go through the following steps:
@@ -56,6 +66,8 @@ Mscolab has undergone significant portion of development for its first release. 
 2. non-autosave model usage is yet to be developed.
 3. An UI can be made to view previous/later version of a file during a 'change'(implemented as commits)
 4. Like checkout, `git revert` can also be implemented to undo change by a single commit.
+5. Messages can be written in markdown.
+6. Onboarding experience can be made more authentic by email verification, password reset etc.
 
 After first release, and some feedback by MSS' users, mscolab is planned to be developed furthermore according to need.
 
