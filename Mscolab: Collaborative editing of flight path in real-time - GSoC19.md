@@ -26,7 +26,7 @@ Both the documentation will be shifted to [mss' rtfd docs](https://mss.readthedo
 
 ### Development ###
 
-[This](#) is a Pull Request to mscolab's `develop` branch containing commits I made during GSoC-19(except [f3b94a5](https://bitbucket.org/wxmetvis/mss/commits/569343813e22ded8611763cc063c00b7d823d25c), and [f5e740b](https://bitbucket.org/wxmetvis/mss/commits/c7bc7dc1c8671807362dec9e15a2fdeaeb3d5178), both were made by Reimar).
+[This](https://bitbucket.org/wxmetvis/mss/pull-requests/689/final-pr) is a Pull Request to mscolab's `develop` branch containing commits I made during GSoC-19(except [f3b94a5](https://bitbucket.org/wxmetvis/mss/commits/569343813e22ded8611763cc063c00b7d823d25c), and [f5e740b](https://bitbucket.org/wxmetvis/mss/commits/c7bc7dc1c8671807362dec9e15a2fdeaeb3d5178), both were made by Reimar).
 
 Apart from that, following is a list of PRs with links against the idea of the PR.
 
