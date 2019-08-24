@@ -12,7 +12,7 @@ http://www.geosci-model-dev.net/5/55/2012/gmd-5-55-2012.pdf
  * Shivashis Padhi: Collaborative editing of flight path in real-time
 
 
-#Important notes will be sent to#
+# Important notes will be sent to #
 
 ## MSS Mailing list: ##
 Please subscribe to
