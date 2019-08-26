@@ -8,7 +8,7 @@
 
 **Project Code** : [Pull Request referencing project code](https://bitbucket.org/wxmetvis/mss/pull-requests/694/gsoc2019-funnelferry/diff)
 
-**Commit log** : [All the commits comprising the all the progress of project](https://bitbucket.org/wxmetvis/mss/pull-requests/692/final-pr-cartopy-migration/commits)
+**Commit log** : [All the commits comprising the all the progress of project](https://bitbucket.org/wxmetvis/mss/pull-requests/694/gsoc2019-funnelferry/commits)
 
 
 A detailed report about my GSoC project regarding migration of basemap dependent code to Cartopy.
