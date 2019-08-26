@@ -6,7 +6,7 @@
 
 **Project** : [Updating Geographical Plotting Routines](https://summerofcode.withgoogle.com/projects/#5105239412178944)
 
-**Project Code** : [Pull Request referencing project code](https://bitbucket.org/wxmetvis/mss/pull-requests/692/final-pr-cartopy-migration/diff)
+**Project Code** : [Pull Request referencing project code](https://bitbucket.org/wxmetvis/mss/pull-requests/694/gsoc2019-funnelferry/diff)
 
 **Commit log** : [All the commits comprising the all the progress of project](https://bitbucket.org/wxmetvis/mss/pull-requests/692/final-pr-cartopy-migration/commits)
 
