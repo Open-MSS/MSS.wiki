@@ -1,3 +1,6 @@
+conda install --file transit_packackes.txt
+
+
 ```
 #!text
 
