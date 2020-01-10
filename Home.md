@@ -14,9 +14,9 @@ https://lists.fz-juelich.de/mailman/listinfo/mss-info
 https://twitter.com/TheMSSystem
 
 
-GSOC
+# GSOC
 
-# 2019 Projects completed
+## 2019 Projects completed
 [Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview) about the Mission Support System
 
 [Two Projects](https://summerofcode.withgoogle.com/organizations/6017901476184064/?sp-page=2) become selected:
