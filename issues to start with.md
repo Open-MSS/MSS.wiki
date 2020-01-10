@@ -9,6 +9,3 @@
 
 
 ### Features ####
-
-* https://bitbucket.org/wxmetvis/mss/issues/325/refactor-replace-pickle-files-by-qsettings
-* https://bitbucket.org/wxmetvis/mss/issues/382/refactor-for-python-3-only-first-step
