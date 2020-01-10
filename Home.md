@@ -21,7 +21,7 @@ https://twitter.com/TheMSSystem
 
 ## 2019 Projects completed
 
-[Two Projects](https://summerofcode.withgoogle.com/organizations/6017901476184064/?sp-page=2) become selected:
+[Two Projects](https://summerofcode.withgoogle.com/organizations/6017901476184064/?sp-page=2) were  selected:
 
  * [Anveshan Lal: Updating Geographical Plotting Routines](https://bitbucket.org/wxmetvis/mss/wiki/Cartopy:%20Updating%20Geographical%20Plotting%20Routines%20-%20%20GSoC%202019)
  * [Shivashis Padhi: Collaborative editing of flight path in real-time](https://bitbucket.org/wxmetvis/mss/wiki/Mscolab:%20Collaborative%20editing%20of%20flight%20path%20in%20real-time%20-%20GSoC19)
