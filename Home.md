@@ -16,8 +16,10 @@ https://twitter.com/TheMSSystem
 
 # GSOC
 
+## 2020 Project ideas
+[Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Overview) about the Mission Support System
+
 ## 2019 Projects completed
-[Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2019/Overview) about the Mission Support System
 
 [Two Projects](https://summerofcode.withgoogle.com/organizations/6017901476184064/?sp-page=2) become selected:
 
