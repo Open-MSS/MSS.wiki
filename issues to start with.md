@@ -6,7 +6,7 @@
 * https://bitbucket.org/wxmetvis/mss/issues/273/new-get-capabilty-request-did-not-block
 * https://bitbucket.org/wxmetvis/mss/issues/252/flightlevels-in-sideview-potentially
 * https://bitbucket.org/wxmetvis/mss/issues/204/server-not-wms-compliant-for-non-existing
-* https://bitbucket.org/wxmetvis/mss/issues/394/sideview-options-dialog-suffix-always-hpa
+
 
 ### Features ####
 
