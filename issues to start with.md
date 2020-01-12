@@ -9,3 +9,5 @@
 
 
 ### Features ####
+* https://bitbucket.org/wxmetvis/mss/issues/516/test-if-messages-text-field-is-saved *
+* https://bitbucket.org/wxmetvis/mss/issues/517/add-more-control-to-add_bulk_permissions *
