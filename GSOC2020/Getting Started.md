@@ -7,7 +7,7 @@
 -   Are there any unusual libraries/applications that need to be
     installed first?
 
-    We are based on [anaconda3](https://www.anaconda.com/distribution/) and [conda-forge](https://conda-forge.org/). The next upcoming major release is based on python 3. The current stable works with python 2 and python 3. All development is done with python 3.
+    We are based on [anaconda3](https://www.anaconda.com/distribution/) and [conda-forge](https://conda-forge.org/). All development is done with python 3.
 
     On linux install `xvfb`. This is used to run tests on a virtual display.  
 
