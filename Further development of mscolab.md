@@ -14,3 +14,4 @@ Some of the important features which `mscolab` lacks, (which are to be worked wi
     * It poses some difficulty as to how should the VCS be coupled with local development, and how are the merge conflicts going to be handled
 
 * The Version Control System for flightpath data is linear, which means say if there are commits C1, C2, C3, C4, made to a file. If we want to checkout to C1 and apply changes of C3 alone, it isn't possible. With packages like [GeoGig](http://geogig.org)/alternatives, which supports branches, merge, etc., we need to make a VCS which truly supports simultaneous development.
+* The chat feature needs an improvement, to support Markdown editing, deleting messages etc.
