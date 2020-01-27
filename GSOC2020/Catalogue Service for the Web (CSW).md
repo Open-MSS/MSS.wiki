@@ -11,7 +11,7 @@
 
 -   **Skills**: Python, Git
 
--   **Difficulty level**: Medium?
+-   **Difficulty level**: Medium
 
 -   **Related Readings/Links**:
      - https://en.wikipedia.org/wiki/Catalogue_Service_for_the_Web
