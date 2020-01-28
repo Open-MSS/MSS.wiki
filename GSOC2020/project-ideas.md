@@ -8,6 +8,7 @@
 
   * [metpy Integration](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/metpy%20integration)
   * [Catalogue Service for the Web (CSW)](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Catalogue%20Service%20for%20the%20Web%20(CSW))
+  * [Mission Support Collaboration Improvements](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Mission%20Support%20Collaboration%20Improvements)
 
 ## Difficulty level: Easy
   * [Improve mscolab Admin View and Chat](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/mscolab%20Admin%20Interface%20and%20Chat)
