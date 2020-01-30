@@ -2,7 +2,7 @@
 
 -   **Project description**:
 
-  *  Client
+  **Client**
 
       Due to the increasing number of variables to be displayed (“layers”), it becomes more and more difficult to find the desired variable in the list.
 
@@ -12,7 +12,7 @@
       We want to have project related and user releated layer configs. It could be more than one layer config. 
       If it is project related all members can see it and we should have same access rules. If it is in the user scope we may want to have a copy or move to the project scope. It should always be possible to select all layers too.  
     
-  * Server
+  **Server**
 
      On server site there should be keywords implemented so that we can use if available also these keywords on the client 
 
