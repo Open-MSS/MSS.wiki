@@ -11,7 +11,7 @@
     If it is project related all members can see it and we should have same access rules. If it is in the user scope we may want to have a copy or move to the project scope. It should always be possible to select all layers too.  
     
 
-    On server site there should be keywords implemented so that we can use if available also these keywords on the client 
+    On the wms server site there should be keywords for layers implemented so that we can use if available also these keywords on the client 
 
 
 -   **Skills**: Python, QT,  Git, Templateing
