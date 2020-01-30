@@ -8,6 +8,8 @@
 
     This necessarily involves a redesign of the PyQT based user interface and the creation of automated testcases for this.
 
+    This may be also become integrated into mscolab
+
 -   **Skills**: Python, QT, UI programming, Git
 
 -   **Difficulty level**: Hard
