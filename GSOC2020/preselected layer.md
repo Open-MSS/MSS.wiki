@@ -4,7 +4,7 @@
 
     Due to the increasing number of variables to be displayed (“layers”), it becomes more and more difficult to find the desired variable in the list.
 
-    Typically people want to look always at the same set of variables. Therefore, it would be nice to have the opportunity to restrict the variable list to only those that one would lie to see. 
+    Typically people want to look always at the same set of variables. Therefore, it would be nice to have the opportunity to restrict the variable list to only those that one would like to see. 
 
     This should be done by a new widget plugged into the navigation of mscolab. 
    We want to have project related and user releated layer configs. It could be more than one layer config. 
