@@ -1,7 +1,6 @@
 ## Difficulty level: Hard
 
  * [Support of Multiple Web Mapping Service Layers](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Support%20of%20multiple%20Web%20Mapping%20Service%20layers)
-
  * [View Restoring and Automated Plotting](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/multiple%20flight%20paths%20and%20views)
 
 ## Difficulty level: Medium
