@@ -10,10 +10,10 @@
   * [Mission Support Collaboration Improvements](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Mission%20Support%20Collaboration%20Improvements)
 
 ## Difficulty level: Easy
-  * [Improve mscolab Admin View and Chat](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/mscolab%20Admin%20Interface%20and%20Chat)
-  * [Preselected Layer](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/preselected%20layer)
   * [Restructure Plotting Layers and provide a Gallery](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Plotting%20Layer%20Gallery)
   * [Enhance KML support](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Enhance%20KML%20support)
+  * [Improve mscolab Admin View and Chat](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/mscolab%20Admin%20Interface%20and%20Chat)
+  * [Preselected Layer](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/preselected%20layer)
 
 ## Your own idea
 
