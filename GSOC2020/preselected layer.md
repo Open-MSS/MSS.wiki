@@ -25,4 +25,4 @@
 
 
 -   **Potential mentors**:
-    shivashispadhi@gmail.com, rb.proj@gmail.com, j.-u.grooss@fz-juelich.de
+    shivashispadhi@gmail.com, rb.proj@gmail.com
