@@ -19,4 +19,4 @@
  
 
 -   **Potential mentors**:
-    rb.proj@gmail.com, j.ungermann@fz-juelich.de, j.-u.grooss@fz-juelich.de
+    rb.proj@gmail.com, j.ungermann@fz-juelich.de
