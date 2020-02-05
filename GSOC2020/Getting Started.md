@@ -15,16 +15,12 @@
     
     Dependent on the IDE there are differences, we try to describe this for anycase.
 
-      * After you installed by conda-forge all mss dependencies by *conda install mss* uninstall mss from your env (`conda remove mss`).
-      * `conda install isodate`
-      * update matplotlib > 3.0.0
+      * After you installed by conda-forge all mss dependencies by *conda install mss* uninstall mss from your env (`conda remove mss --force`).
       * Add the path of your development mss directory to $PYTHONPATH 
       * Verify by `pytest` in your mss directory that tests are executed
       * `python workspace/mss/mslib/mswms/demodata.py` (see output on screen)
       * `python workspace/mss/mslib/mswms/mswms.py`
       * `python workspace/mss/mslib/msui/mss_pyui.py`
- 
-     
 
 -   What type of source control do you use? 
     
