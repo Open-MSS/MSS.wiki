@@ -23,4 +23,4 @@
     * http://www.opengeospatial.org/standards/wms/introduction
 
 -   **Potential mentors**:
-    rb.proj@gmail.com, j.ungermann@fz-juelich.de, j.-u.grooss@fz-juelich.de
+    rb.proj@gmail.com, j.ungermann@fz-juelich.de
