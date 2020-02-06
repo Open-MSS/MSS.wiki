@@ -5,7 +5,6 @@
 
 ## Difficulty level: Medium
 
-  * [metpy Integration](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/metpy%20integration)
   * [Catalogue Service for the Web (CSW)](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Catalogue%20Service%20for%20the%20Web%20(CSW))
   * [Mission Support Collaboration Improvements](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Mission%20Support%20Collaboration%20Improvements)
 
