@@ -49,7 +49,7 @@
     We have two branches in the project. 
 
       * stable is meant for bugfixes only of the current major release.
-      * develop is for all kind of development. This is the branch which is used for new features and API changes. develop should always be in a functional state. If you work on something you make a new branch based on develop in your repository. Of course if you do a bug fix for a stable release this has to be done there. In case of doubt ask one of the mentors.
+      * develop is for all kind of development. This is the branch which is used for new features and API changes. develop should always be in a functional state. If you work on something you make a new branch based on develop in your repository. Of course if you do a bug fix for a stable release this has to be done in a branch based of stable. In case of doubt ask one of the mentors.
     
 -   What's the process for submitting your first bug fix?
 
