@@ -53,10 +53,10 @@
     
 -   What's the process for submitting your first bug fix?
 
-    We like to have a fork of the project, creating a branch based on the develop branch, claiming an issue, working on that issue, talking about that, sending a pull request
+    We like to have a fork of the project, creating a branch based on the develop/stable branch, claiming an issue, working on that issue, talking about that, sending a pull request
 
 
--   Where should students look to find easy bugs to try out?
+-   Where should students look to find easy issues to try out?
 
     [Issues to start with](https://bitbucket.org/wxmetvis/mss/wiki/issues%20to%20start%20with)
 
