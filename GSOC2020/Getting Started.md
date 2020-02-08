@@ -4,10 +4,9 @@
 
     use the section where we describe this option 
 
-```
-conda install mss
-conda remove mss --force
-```
+    conda install mss
+    conda remove mss --force
+
 
     https://mss.readthedocs.io/en/stable/development.html
 
