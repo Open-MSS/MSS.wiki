@@ -5,11 +5,8 @@
     use the section where we describe this option 
 
 ```
-#!sh
-
 conda install mss
 conda remove mss --force
-
 ```
 
     https://mss.readthedocs.io/en/stable/development.html
