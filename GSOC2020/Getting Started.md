@@ -2,6 +2,14 @@
 
 -   Where is the link to a setup guide for new developers?
 
+    use the section where we describe this option ```
+#!sh
+
+conda install mss
+conda remove mss --force
+
+```
+
     https://mss.readthedocs.io/en/stable/development.html
 
 -   Are there any unusual libraries/applications that need to be
