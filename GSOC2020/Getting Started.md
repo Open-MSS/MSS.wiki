@@ -4,7 +4,7 @@
 
     use the section where we describe this option 
 
-    ```
+```
 #!sh
 
 conda install mss
