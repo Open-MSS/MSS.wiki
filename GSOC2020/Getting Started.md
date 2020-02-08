@@ -2,7 +2,9 @@
 
 -   Where is the link to a setup guide for new developers?
 
-    use the section where we describe this option ```
+    use the section where we describe this option 
+
+    ```
 #!sh
 
 conda install mss
