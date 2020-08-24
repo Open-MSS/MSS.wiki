@@ -14,4 +14,24 @@ Keyhole Markup Language (KML) is an XML notation for expressing geographic annot
 
 In this project, I will redesign and implement a better UI to display multiple KML files simultaneously. I will also be focussing on enhancing useful features from KML specification and implementing them in the MSS frontend.
 
+
 My full proposal can be accessed [here](https://docs.google.com/document/d/1CqKeUrWIVderLWGh7aKV5_3WCKhiWSaYdCliuWDbdB8/edit?usp=sharing).
+
+## Documentation ##
+
+User Documentation is available [here](https://bitbucket.org/withoutwaxaryan/mss/commits/b9d9eef683458d28e61e051ce3a0b8c78218d07d).
+
+This documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.io/) when my work is prepared for a stable release with MSS.
+
+A Demonstration Video explaining the features added can be accessed here.
+
+## Features Added ##
+
+* A Minimal UI KML Overlay Interface for smooth access and removal of KML Files
+* Support for Displaying Multiple KML Files on the map *simultaneously*
+* Realtime Customization Option for LineWidth & Colour of each individual KML File
+* Toggle feature to Display/Hide plot of individual KML Files on the map
+* Merge KML Files Option to *combine* many KML Files into a single KML File
+* Added Fastkml Support to parse all geometries & specific Styles of KML Specification
+* Added excellent Test Samples & Tests to test out the capabilities of Fastkml implementation
+* Relevant minor fixes to improve UX of KML Overlay Dock Widget.
