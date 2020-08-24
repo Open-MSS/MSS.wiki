@@ -35,3 +35,7 @@ A Demonstration Video explaining the features added can be accessed here.
 * Added Fastkml Support to parse all geometries & specific Styles of KML Specification
 * Added excellent Test Samples & Tests to test out the capabilities of Fastkml implementation
 * Relevant minor fixes to improve UX of KML Overlay Dock Widget.
+
+## Relevant PRs in Development ##
+
+All PRs I created have been merged into
