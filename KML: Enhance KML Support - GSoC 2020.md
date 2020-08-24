@@ -36,6 +36,16 @@ A Demonstration Video explaining the features added can be accessed here.
 * Added excellent Test Samples & Tests to test out the capabilities of Fastkml implementation
 * Relevant minor fixes to improve UX of KML Overlay Dock Widget.
 
-## Relevant PRs in Development ##
+## Relevant Pull Requests (PRs) in Development ##
 
-All PRs I created have been merged into
+All PRs I created have been merged into my ``` GSOC2020-AryanGupta``` branch. 
+
+Here is a list of my PRs with their related topics of development.
+
+| Topic | Link to Relevant PR |
+| ----- | ------------------- |
+| Added Fastkml Support     | https://bitbucket.org/wxmetvis/mss/pull-requests/829     |
+| Bug Fixes in Migration to Fastkml  | https://bitbucket.org/wxmetvis/mss/pull-requests/835        |
+| KML Overlay UI | https://bitbucket.org/wxmetvis/mss/pull-requests/836 |
+| KML Test Samples & Enhanced Features | https://bitbucket.org/wxmetvis/mss/pull-requests/851 |
+| Documentation & Tests for KML Overlay | https://bitbucket.org/wxmetvis/mss/pull-requests/859 |
