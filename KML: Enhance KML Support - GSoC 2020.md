@@ -71,4 +71,12 @@ If the MSS Developers choose to progress further into KML, here are the followin
 
 * Support for External Map Images : Users can upload their own maps, and plot KML Files on those maps.
 * Creating a Package for Test Samples (using xstatic-py)
-* Implementation of Balloon Styles by making the Map Interface capable of interaction with the mouse
+* Implementation of Balloon Styles by making the Map Interface capable of interaction with the mouse.
+
+## Acknowledgements ## 
+
+I'm thankful to my mentors Joern, Reimar and Christian who provided immense support and motivation to persevere through all my difficulties. They sympathised with my problems and gave me ideas on how to face the challenges head on. Without their guidance, I would have been lost. 
+
+I'm also grateful to MSS, PSF & the GSoC Community. This program has made me more confident about my abilities, and has strengthened my belief in the fact that passion, perseverance and patience can help you achieve wonders!
+
+Finally, to the Open Source Community : Thank you for being so welcoming. I started from scratch and three months later, its still hard for me to believe that I developed a feature of a software :)) Thank you for giving me this opportunity, and I'll personally continue forward the Open Source spirit with my future contributions.
