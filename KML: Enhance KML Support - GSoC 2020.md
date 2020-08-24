@@ -60,3 +60,15 @@ Users can :
 * Customize Colour and LineWidth of any and every KML File
 * Merge desired KML Files into a single KML File
 * Continue their work from where they left off, with our 'Restore Latest Work' support.
+
+## Future Scope of Project ##
+
+I believe my work covers critical support needed to enhance KML Support in MSS. My mentors are content with the progress I have achieved with KML. As far as MSS is concerned, my implementation satisfies all major criteria that one deals with through KML.
+
+Since KML is a vast field in itself with numerous features, I implemented only the ones which were of use to MSS and the scientific community which uses the software.
+
+If the MSS Developers choose to progress further into KML, here are the following points to focus on : 
+
+* Support for External Map Images : Users can upload their own maps, and plot KML Files on those maps.
+* Creating a Package for Test Samples (using xstatic-py)
+* Implementation of Balloon Styles by making the Map Interface capable of interaction with the mouse
