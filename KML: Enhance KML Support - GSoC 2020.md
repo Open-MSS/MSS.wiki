@@ -73,7 +73,7 @@ If the MSS Developers choose to progress further into KML, here are the followin
 * Creating a Package for Test Samples (using xstatic-py)
 * Implementation of Balloon Styles by making the Map Interface capable of interaction with the mouse.
 
-## Acknowledgements ## 
+## Acknowledgements ##
 
 I'm thankful to my mentors Joern, Reimar and Christian who provided immense support and motivation to persevere through all my difficulties. They sympathised with my problems and gave me ideas on how to face the challenges head on. Without their guidance, I would have been lost. 
 
