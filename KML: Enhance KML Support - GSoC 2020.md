@@ -45,7 +45,18 @@ Here is a list of my PRs with their related topics of development.
 | Topic | Link to Relevant PR |
 | ----- | ------------------- |
 | Added Fastkml Support     | https://bitbucket.org/wxmetvis/mss/pull-requests/829     |
-| Bug Fixes in Migration to Fastkml  | https://bitbucket.org/wxmetvis/mss/pull-requests/835        |
+| Bug Fixes in Migration to Fastkml  | https://bitbucket.org/wxmetvis/mss/pull-requests/835 |
 | KML Overlay UI | https://bitbucket.org/wxmetvis/mss/pull-requests/836 |
 | KML Test Samples & Enhanced Features | https://bitbucket.org/wxmetvis/mss/pull-requests/851 |
 | Documentation & Tests for KML Overlay | https://bitbucket.org/wxmetvis/mss/pull-requests/859 |
+
+## User Relevant Outcomes ##
+
+Users can : 
+
+* Add & Remove Multiple KML Files with ease
+* Plot Multiple KML Files simultaneously on the map
+* Display/Hide individual KML Files through a checkbox
+* Customize Colour and LineWidth of any and every KML File
+* Merge desired KML Files into a single KML File
+* Continue their work from where they left off, with our 'Restore Latest Work' support.
