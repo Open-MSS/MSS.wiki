@@ -58,7 +58,7 @@ Users can :
 * Add & Remove Multiple KML Files with ease
 * Plot Multiple KML Files simultaneously on the map
 * Display/Hide individual KML Files through a checkbox
-* Customize Colour and LineWidth of any and every KML File
+* Customize Colour and LineWidth of all KML Files
 * Merge desired KML Files into a single KML File
 * Continue their work from where they left off, with our 'Restore Latest Work' support.
 
