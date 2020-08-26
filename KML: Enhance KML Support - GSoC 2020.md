@@ -33,6 +33,7 @@ A Demonstration Video explaining the features added can be accessed [here](https
 * Realtime Customization Option for LineWidth & Colour of each individual KML File
 * Toggle feature to Display/Hide plot of individual KML Files on the map
 * Merge KML Files Option to *combine* many KML Files into a single KML File
+* Restore previously opened files with their specific attributes
 * Added Fastkml Support to parse all geometries & specific Styles of KML Specification
 * Added excellent Test Samples & Tests to test out the capabilities of Fastkml implementation
 * Relevant minor fixes to improve UX of KML Overlay Dock Widget.
