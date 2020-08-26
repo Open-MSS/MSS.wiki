@@ -23,7 +23,7 @@ User Documentation is available [here](https://bitbucket.org/withoutwaxaryan/mss
 
 This documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.io/) when my work is prepared for a stable release with MSS.
 
-A Demonstration Video explaining the features added can be accessed here.
+A Demonstration Video explaining the features added can be accessed [here](https://youtu.be/G4aPIRLBz9U).
 
 ## Features Added ##
 
