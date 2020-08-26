@@ -49,6 +49,7 @@ Here is a list of my PRs with their related topics of development.
 | KML Overlay UI | https://bitbucket.org/wxmetvis/mss/pull-requests/836 |
 | KML Test Samples & Enhanced Features | https://bitbucket.org/wxmetvis/mss/pull-requests/851 |
 | Documentation & Tests for KML Overlay | https://bitbucket.org/wxmetvis/mss/pull-requests/859 |
+| Final Edits & fixes | https://bitbucket.org/wxmetvis/mss/pull-requests/863 |
 
 ## User Relevant Outcomes ##
 
@@ -72,10 +73,11 @@ If the MSS Developers choose to progress further into KML, here are the followin
 * Support for External Map Images : Users can upload their own maps, and plot KML Files on those maps.
 * Creating a Package for Test Samples (using xstatic-py)
 * Implementation of Balloon Styles by making the Map Interface capable of interaction with the mouse.
+* Extension of Map capabilities to allow *drawing* KML Elements on the map itself
 
 ## Acknowledgements ##
 
-I'm thankful to my mentors Joern, Reimar and Christian who provided immense support and motivation to persevere through all my difficulties. They sympathised with my problems and gave me ideas on how to face the challenges head on. Without their guidance, I would have been lost. 
+I'm thankful to my mentors Joern, Reimar and Christian who provided immense support and motivation to persevere through all my difficulties. They sympathised with my problems and gave me ideas on how to face the challenges head on. Without their guidance, I would have been lost. I would also like to thank my GSoC mate Tanish who helped me out with my small doubts from time to time :))
 
 I'm also grateful to MSS, PSF & the GSoC Community. This program has made me more confident about my abilities, and has strengthened my belief in the fact that passion, perseverance and patience can help you achieve wonders!
 
