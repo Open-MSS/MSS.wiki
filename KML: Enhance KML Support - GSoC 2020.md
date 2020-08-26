@@ -25,7 +25,6 @@ This documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.i
 
 A Demonstration Video explaining the features added can be accessed [here](https://youtu.be/G4aPIRLBz9U).
 
-
 ## Features Added ##
 
 * A Minimal UI KML Overlay Interface for smooth access and removal of KML Files
