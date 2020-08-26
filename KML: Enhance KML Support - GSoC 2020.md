@@ -25,11 +25,6 @@ This documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.i
 
 A Demonstration Video explaining the features added can be accessed [here](https://youtu.be/G4aPIRLBz9U).
 
-[[embed url=http://www.youtube.com/watch?v=G4aPIRLBz9U]]
-
-[[embed url=http://www.youtube.com/watch?v=6YbBmqUnoQM]]
-
-
 
 ## Features Added ##
 
