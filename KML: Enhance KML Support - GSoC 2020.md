@@ -25,7 +25,7 @@ This documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.i
 
 A Demonstration Video explaining the features added can be accessed below.
 
-[![gsoc3.png](https://bitbucket.org/repo/MBp6Xa/images/452652835-gsoc3.png)](https://youtu.be/G4aPIRLBz9U "Click on Image for demo video")
+[![gsoc](https://img.youtube.com/vi/G4aPIRLBz9U/hq3.jpg)](https://youtu.be/G4aPIRLBz9U "Click on Image for demo video")
 
 ## Features Added ##
 
