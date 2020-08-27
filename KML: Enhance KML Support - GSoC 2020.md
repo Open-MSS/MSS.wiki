@@ -31,6 +31,9 @@ A Demonstration Video explaining the features added can be accessed below.
 
 [![gsoc1.png](https://bitbucket.org/repo/MBp6Xa/images/4232435160-gsoc1.png)](https://youtu.be/G4aPIRLBz9U " Click on Image for demo video")
 
+
+[![gsoc2.png](https://bitbucket.org/repo/MBp6Xa/images/1780245447-gsoc2.png)](https://youtu.be/G4aPIRLBz9U " Click on Image for demo video")
+
 ## Features Added ##
 
 * A Minimal UI KML Overlay Interface for smooth access and removal of KML Files
