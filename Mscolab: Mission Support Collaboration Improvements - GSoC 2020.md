@@ -47,10 +47,11 @@ The following is the list of pull requests I have made for my project. All my pu
 | Added tests for waypoint merge dialog                                          | https://bitbucket.org/wxmetvis/mss/pull-requests/860 |
 | Added help dialog and did minor bug fixes                                      | https://bitbucket.org/wxmetvis/mss/pull-requests/861 |
 | Fixed database setup and seed script                                           | https://bitbucket.org/wxmetvis/mss/pull-requests/862 |
+| Fixed CLI bugs and added final documentation                                   | https://bitbucket.org/wxmetvis/mss/pull-requests/864 |
 
 ## Documentation
 
-The documentation for mscolab can be found here. (**ADD LINK**)
+The documentation for Mscolab can be found here. (**ADD LINK**)
 
 The documentation will be shifted to the official [MSS docs](https://mss.readthedocs.io/) when my code is prepared for the stable release.
 
