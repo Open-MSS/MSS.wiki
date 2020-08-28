@@ -6,11 +6,11 @@
 
 **Mentors:** Reimar Bauer, Shivashis Padhi, Jörn Ungermann, Jens-Uwe Grooß
 
+My full [proposal](https://docs.google.com/document/d/10CocFLPUBSVJV-9EnyFxVtiIx4mWE8do9_mkY0sKqY4/edit?usp=sharing).
+
 [Project link on GSoC website](https://summerofcode.withgoogle.com/projects/#5646905243074560)
 
 [Weekly check-in and blogs on PSF Website](https://blogs.python-gsoc.org/en/tanish19s-blog/)
-
-My full [proposal](https://docs.google.com/document/d/10CocFLPUBSVJV-9EnyFxVtiIx4mWE8do9_mkY0sKqY4/edit?usp=sharing).
 
 ## Project Details
 
