@@ -10,6 +10,8 @@
 
 [Weekly check-in and blogs on PSF Website](https://blogs.python-gsoc.org/en/tanish19s-blog/)
 
+My full [proposal](https://docs.google.com/document/d/10CocFLPUBSVJV-9EnyFxVtiIx4mWE8do9_mkY0sKqY4/edit?usp=sharing).
+
 ## Project Details
 
 The Mission Support system is an application for scientists in the field of atmospheric science to help them simplify the process of planning a scientific flight in which parameters of the atmosphere are measured. It allows users to map out the possible flight paths while taking into consideration different meteorological data and forecasted parameters and viewing them along possible regions of the flight path. In Google Summer of Code 2019, the Mission Support Collaboration(mscolab) module was developed which allowed real-time collaboration and editing of flight paths of a project. However, there were some key features which were missing from the mscolab module. I worked on the following features for my GSoC project:
@@ -22,7 +24,6 @@ The Mission Support system is an application for scientists in the field of atmo
 
 - **Local Flight Path Editing:** A new workflow for the users was added where they can work on a local copy of the flight path which stays on their machine. This allows users to try out different changes to the flighttrack without disturbing the common flight track. The user can also fetch the common flight track at any point and merge it with his/her own local one using the new merge dialog box. Once the user is done with their work they can push their changes to the server making it available to everyone.
 
-My full proposal can be viewed [here](https://docs.google.com/document/d/10CocFLPUBSVJV-9EnyFxVtiIx4mWE8do9_mkY0sKqY4/edit?usp=sharing).
 
 ## Development
 
@@ -55,7 +56,7 @@ The documentation will be shifted to the official [MSS docs](https://mss.readthe
 
 ## Demonstration
 
-A demonstration video covering all the work I did can be found here. (**ADD LINK**)
+All my work is demonstrated in this [video](https://www.youtube.com/watch?v=kSFBcEe830I).
 
 ## Final Outcomes
 
