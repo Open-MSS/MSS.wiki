@@ -18,16 +18,17 @@ The Mission Support system is an application for scientists in the field of atmo
 
 - **Admin Dashboard:** In a flight campaign there can be multiple users who need to collaborate on a project. I worked on a new _admin window_ which allow flight path project administrators to quickly manage all the users working on a project. With a simple tabular view and easy to user filters, administrators can now quickly add, update or delete the access levels of users. There is also a feature to import permissions from a different project to quickly get started with the same set of users on a new project.
 
-- **Chat Service Improvements:** The existing mscolab chat only support plain text messages. I have completely redesigned the whole chat interface and added multiple commonly used chat features like search, delete message, reply-to message, image/document upload and markdown formatting of messages making the mscolab more robust and powerful.
+- **Chat Service Improvements:** The existing Mscolab chat only supported plain text messages. I have completely redesigned the whole chat interface and added multiple commonly used chat features like search, delete message, reply-to message, image/document upload and markdown formatting of messages making the Mscolab more robust and powerful.
 
 - **Improved Version Management:** With so many changes happening to the flight path, the ability to keep track of different versions and reverting to a previous version was a crucial feature. I extended the existing version management functionalities by creating a new window for version management where administrators can easily compare a version with the current flight track and set names for important versions.
 
 - **Local Flight Path Editing:** A new workflow for the users was added where they can work on a local copy of the flight path which stays on their machine. This allows users to try out different changes to the flighttrack without disturbing the common flight track. The user can also fetch the common flight track at any point and merge it with his/her own local one using the new merge dialog box. Once the user is done with their work they can push their changes to the server making it available to everyone.
 
+Apart from these major components, I worked on fixing some existing Mscolab bugs, improved the UI and added a help dialog for new users to get acquainted with all the features of Mscolab.
 
 ## Development
 
-The following is the list of pull requests I have made for my project. All my pull requests are made to the branch - [`GSOC2020-TanishGrover`](https://bitbucket.org/wxmetvis/mss/branch/GSOC2020-TanishGrover#diff). This branch will soon be merged to the [`develop`](https://bitbucket.org/wxmetvis/mss/branch/develop) branch of MSS. The list is ordered from my first PR to last.
+The following is the list of pull requests I have made for my project. All my pull requests are made to the branch - [`GSOC2020-TanishGrover`](https://bitbucket.org/wxmetvis/mss/branch/GSOC2020-TanishGrover#diff). All my work has now been merged to the [`develop`](https://bitbucket.org/wxmetvis/mss/branch/develop) branch of MSS. The list is ordered from my first PR to last.
 
 | **PR Content**                                                                 | **Link to PR**                                       |
 | ------------------------------------------------------------------------------ | ---------------------------------------------------- |
@@ -51,7 +52,7 @@ The following is the list of pull requests I have made for my project. All my pu
 
 ## Documentation
 
-The documentation for Mscolab can be found here. (**ADD LINK**)
+The updated documentation can be found [here](https://bitbucket.org/wxmetvis/mss/src/GSOC2020-TanishGrover/docs/).
 
 The documentation will be shifted to the official [MSS docs](https://mss.readthedocs.io/) when my code is prepared for the stable release.
 
@@ -71,14 +72,14 @@ All my work is demonstrated in this [video](https://www.youtube.com/watch?v=kSFB
 
 ## Future Scope
 
-Mscolab has now become a much more complete application. It can now become the primary use-case of MSS. We can now scrap the existing startup window of MSS and merge it with the mscolab window as mscolab. Other further improvements that can be made to MSS are:
+Mscolab has now become a much more complete application. It can now become the primary use-case of MSS. We can now scrap the existing startup window of MSS and merge it with the Mscolab window. Other further improvements that can be made to MSS are:
 
-1. Improving the configuration and setup process for mscolab server.
+1. Improving the configuration and setup process for Mscolab server.
 2. Improving the user interface and making it more intuitive.
 3. Moving away from file system towards proper databases for waypoint storage.
-4. Adding support for other file formats apart from FTML
+4. Adding support for other file formats apart from FTML.
 
-My changes would most likely be a part of MSS version 2.0.0. After the release and some feedback from MSS users, further development plan for mscolab will be made.
+My changes would most likely be a part of MSS version 2.0.0. After the release and some feedback from MSS users, further development plan for Mscolab will be made.
 
 ## Acknowledgements
 
