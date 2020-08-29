@@ -58,7 +58,7 @@ The documentation will be shifted to the official [MSS docs](https://mss.readthe
 
 ## Demonstration
 
-All my work is demonstrated in this [video](https://www.youtube.com/watch?v=kSFBcEe830I).
+All my work is demonstrated in this [video](https://youtu.be/eDBnULXvo7M).
 
 ## Final Outcomes
 
