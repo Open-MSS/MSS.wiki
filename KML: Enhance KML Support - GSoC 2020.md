@@ -53,7 +53,7 @@ Here is a list of my PRs with their related topics of development.
 | KML Test Samples & Enhanced Features | https://bitbucket.org/wxmetvis/mss/pull-requests/851 |
 | Documentation & Tests for KML Overlay | https://bitbucket.org/wxmetvis/mss/pull-requests/859 |
 | Final Edits & fixes | https://bitbucket.org/wxmetvis/mss/pull-requests/863 |
-| Fixed pep8 issues | | https://bitbucket.org/wxmetvis/mss/pull-requests/865 |
+| Fixed pep8 issues  | https://bitbucket.org/wxmetvis/mss/pull-requests/865 |
 | Solving Bandit Issues in Fastkml ** | https://github.com/cleder/fastkml/pull/87 |
 
 ** PR opened in Fastkml Library, yet to be merged.
