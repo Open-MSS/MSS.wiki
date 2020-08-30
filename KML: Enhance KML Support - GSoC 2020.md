@@ -19,7 +19,7 @@ My full proposal can be accessed [here](https://docs.google.com/document/d/1CqKe
 
 ## Documentation ##
 
-User Documentation is available [here](https://bitbucket.org/wxmetvis/mss/src/GSOC2020-AryanGupta/docs/kml_guide.rst?mode=edit&spa=0&at=GSOC2020-AryanGupta&fileviewer=file-view-default).
+User Documentation is available [here](https://bitbucket.org/wxmetvis/mss/src/develop/docs/kml_guide.rst).
 
 This documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.io/) when my work is prepared for a stable release with MSS.
 
