@@ -20,8 +20,8 @@
 -   **Difficulty level**: Easy
 
 -   **Related Readings/Links**:
-     - https://bitbucket.org/wxmetvis/mss/issues/521/add-a-gallery-for-available-layers
-     - https://bitbucket.org/wxmetvis/mss/issues/290/remove-class-instantiation-for-hv
+     - https://github.com/Open-MSS/MSS/issues/521/add-a-gallery-for-available-layers
+     - https://github.com/Open-MSS/MSS/issues/290/remove-class-instantiation-for-hv
      - https://matplotlib.org/gallery/index.html
      - https://www.sphinx-doc.org/en/2.0/usage/restructuredtext/basics.html
 

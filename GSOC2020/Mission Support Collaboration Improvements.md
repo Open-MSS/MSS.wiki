@@ -20,7 +20,7 @@
 -   **Difficulty level**: medium
 
 -   **Related Readings/Links**:
-     - https://bitbucket.org/wxmetvis/mss/wiki/Mscolab:%20Collaborative%20editing%20of%20flight%20path%20in%20real-time%20-%20GSoC19
+     - https://github.com/Open-MSS/MSS/wiki/Mscolab:%20Collaborative%20editing%20of%20flight%20path%20in%20real-time%20-%20GSoC19
 
 
 -   **Potential mentors**:

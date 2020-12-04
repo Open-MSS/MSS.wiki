@@ -15,7 +15,7 @@
 -   **Difficulty level**: Easy
 
 -   **Related Readings/Links**:
-     - https://bitbucket.org/wxmetvis/mss/issues/475/improved-kml-support
+     - https://github.com/Open-MSS/MSS/issues/475/improved-kml-support
      - https://github.com/googlearchive/kml-samples
 
 

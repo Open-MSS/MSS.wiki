@@ -1,4 +1,4 @@
-`mscolab` or "Mission Support Collaboration", is a collaborative platform to use MSS. Please read about [here](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Overview) before moving further. The features that have been developed till date are
+`mscolab` or "Mission Support Collaboration", is a collaborative platform to use MSS. Please read about [here](https://github.com/Open-MSS/MSS/wiki/GSOC2020/Overview) before moving further. The features that have been developed till date are
 
 * Real-time synchronization of change in flightpath
 * Messaging system, that has notifications enabled for changes made to flightpath

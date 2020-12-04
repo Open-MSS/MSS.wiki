@@ -19,9 +19,9 @@
 -   **Difficulty level**: Easy
 
 -   **Related Readings/Links**:
-     - https://bitbucket.org/wxmetvis/mss/issues/520/restrict-number-of-displayed-variables
+     - https://github.com/Open-MSS/MSS/issues/520/restrict-number-of-displayed-variables
      - http://schemas.opengis.net/wms/1.1.1/capabilities_1_1_1.xml
-     - https://bitbucket.org/wxmetvis/mss/wiki/Mscolab:%20Collaborative%20editing%20of%20flight%20path%20in%20real-time%20-%20GSoC19
+     - https://github.com/Open-MSS/MSS/wiki/Mscolab:%20Collaborative%20editing%20of%20flight%20path%20in%20real-time%20-%20GSoC19
 
 
 -   **Potential mentors**:

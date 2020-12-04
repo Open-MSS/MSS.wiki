@@ -31,18 +31,18 @@
 
 -   What type of source control do you use? 
     
+     
+    * We use git on github
+    https://github.com/Open-MSS/MSS
     
-    * We use git on bitbucket
-    https://bitbucket.org/wxmetvis/mss
+    * Git handbook:
+    https://guides.github.com/introduction/git-handbook/
     
-    * Git tutorial on bitbucket:
-    https://www.atlassian.com/git
-    
-    * Bitbucket tutorial
-    https://confluence.atlassian.com/bitbucket/tutorials-755338051.html
+    * GitHub Guides
+    https://guides.github.com/
     
     * MSS Development Guidelines
-    https://mss.readthedocs.io/en/stable/development.html
+
     
 -   Which branch have I to use?
 
@@ -58,6 +58,6 @@
 
 -   Where should students look to find easy issues to try out?
 
-    [Issues to start with](https://bitbucket.org/wxmetvis/mss/wiki/issues%20to%20start%20with)
+    [Issues to start with](https://github.com/Open-MSS/MSS/wiki/issues%20to%20start%20with)
 
-Back to [Overview](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Overview)
+Back to [Overview](https://github.com/Open-MSS/MSS/wiki/GSOC2020/Overview)

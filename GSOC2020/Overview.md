@@ -13,7 +13,7 @@ scientific questions by measurements. A lot of other conditions apply to researc
 altitude and range, ambient temperature, flight permissions in different flight information regions and
 aircraft traffic routes. 
 
-![wise12_overview_a.png](https://bitbucket.org/repo/MBp6Xa/images/645240775-wise12_overview_a.png)
+[[images/wise12_overview_a.png]]
 
 MSS helps to optimize the scientific outcome of the research flights by displaying the planned flight route and the corresponding model parameters in the same platform for many discussed options. It does therefore reduce somehow the amount of flight hours that is needed to answer a scientific question and thus saves in the end taxpayers money.
 In detail, this software helps to review a big amount of meteorological and model data by viewing the forecasted parameters of interest along possible regions of a proposed flight path. Data and possible flight paths can be displayed on a horizontal view (map projection) or on a vertical view (along the proposed flight path). Flight paths can be constructed and modified on these views. Exchange through a waypoint table is also possible.
@@ -24,7 +24,7 @@ The MSS software includes a template for a Webmap server providing own model dat
 MSS is developed and used mainly by scientists of various institutions involved in scientific aircraft based missions, including universities and the German research institutions DLR, KIT, and Forschungszentrum Jülich. Improving the software will improve the quality of the research flights and will also enable its use for other scientific areas, e.g. planning of ship routes.
 
  * [Mission Support System’s Documentation](https://mss.readthedocs.io/en/stable)
- * [Getting started](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/Getting Started)
- * [Simple issues](https://bitbucket.org/wxmetvis/mss/wiki/issues%20to%20start%20with)
- * [GSOC 2020 Project ideas](https://bitbucket.org/wxmetvis/mss/wiki/GSOC2020/project-ideas)
- * [Contact](https://bitbucket.org/wxmetvis/mss/wiki/Contact)
+ * [Getting started](https://github.com/Open-MSS/MSS/wiki/GSOC2020/Getting Started)
+ * [Simple issues](https://github.com/Open-MSS/MSS/wiki/issues%20to%20start%20with)
+ * [GSOC 2020 Project ideas](https://github.com/Open-MSS/MSS/wiki/GSOC2020/project-ideas)
+ * [Contact](https://github.com/Open-MSS/MSS/wiki/Contact)
