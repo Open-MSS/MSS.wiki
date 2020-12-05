@@ -58,5 +58,4 @@
 
 -   Where should students look to find easy issues to try out?
 
-    [Issues to start with](https://github.com/Open-MSS/MSS/wiki/issues%20to%20start%20with)
-
+    look for "FirstIssue" labeled Issues 
