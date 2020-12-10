@@ -4,9 +4,10 @@
 
     use the section where we describe this option 
 
-    `conda install mss`
+    `conda install mss` / `mamba install mss`
 
-    `conda remove mss --force`
+     By `conda remove mss --force` you can remove only the mss package and keep all needed packages in your environment.
+     While you add the development path to the `PYTHONPATH` you don't have conflicts by installed packages with the recent source. 
 
 
     https://mss.readthedocs.io/en/stable/development.html
@@ -58,4 +59,4 @@
 
 -   Where should students look to find easy issues to try out?
 
-    look for "FirstIssue" labeled Issues 
+    look for "First Issue" labeled Issues 
