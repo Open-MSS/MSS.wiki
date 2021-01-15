@@ -59,4 +59,4 @@
 
 -   Where should students look to find easy issues to try out?
 
-    look for "First Issue" labeled Issues 
+    look for "Good First Issue" labeled Issues 
