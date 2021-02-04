@@ -25,8 +25,8 @@ The MSS software includes a template for a Webmap server providing own model dat
 MSS is developed and used mainly by scientists of various institutions involved in scientific aircraft based missions, including universities and the German research institutions DLR, KIT, and Forschungszentrum Jülich. Improving the software will improve the quality of the research flights and will also enable its use for other scientific areas, e.g. planning of ship routes.
 
  * [Mission Support System’s Documentation](https://mss.readthedocs.io/en/stable)
- * [Getting started](https://github.com/Open-MSS/MSS/wiki/Getting-Started)
- * [Contact](https://github.com/Open-MSS/MSS/wiki/Contact)
+ * [Contributing](https://open-mss.github.io/contributing/)
+ * [Contact](https://open-mss.github.io/develop/contact)
 
 
 Activities
