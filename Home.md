@@ -34,6 +34,12 @@ Activities
 
 # GSOC
 
+## 2021 in preparations
+We try to apply with the [Python Summer of Code](https://python-gsoc.org/) on the next [Google Summer of Code](https://summerofcode.withgoogle.com/)
+
+We will add further ideas to our [GSOC 2021 Ideas page](https://open-mss.github.io/develop/GSOC2021/ideas).
+
+
 ## 2020 Project completed
 [Two Projects](https://summerofcode.withgoogle.com/archive/2020/organizations/6706162411503616/) were selected:
 
