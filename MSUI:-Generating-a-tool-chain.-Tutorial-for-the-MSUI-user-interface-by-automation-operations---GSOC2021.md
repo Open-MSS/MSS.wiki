@@ -106,7 +106,8 @@ The following is a table for all the Pull Requests that I have requested into th
 | Remote Sensing and satellite track prediction tutorial, added option to record a particular area                                                                                           | https://github.com/Open-MSS/MSS/pull/1136                   |
 | Completed KML overlay, Hexagon Control and Performance settings tutorial, fixed bugs                                                                                                       | https://github.com/Open-MSS/MSS/pull/1144                   |
 | Mscolab tutorial, text translation and text-to-speech feature for generating audios                                                                                                        | https://github.com/Open-MSS/MSS/pull/1162                   |
-|                                                                                                                                                                                            |                                                             |
+|                                                                                                                                               Updated the documentation with tutorials.rst file and added some text files | https://github.com/Open-MSS/MSS/pull/1166 |
+
 
 ## Final Outcomes
 ---
