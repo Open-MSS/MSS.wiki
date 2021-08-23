@@ -93,11 +93,11 @@ _Don't confuse the tutorial videos as manually created. They were automatically 
 ## Development Work
 ---
 
-The following is a table for all the Pull Requests that I have requested into the branch  [`GSOC2021-HrithikKumarVerma`](https://github.com/Open-MSS/MSS/tree/GSOC2021-HrithikKumarVerma). All my PRs have been merged into this branch and they are ordered below in ascending order of time.
+The following is a table for all the Pull Requests that I have requested into the branch  [`GSOC2021-HrithikKumarVerma`](https://github.com/Open-MSS/MSS/tree/GSOC2021-HrithikKumarVerma). All my PRs have been **merged** into this branch and they are ordered below in ascending order of time. There is also one closed PR.
 
 | &nbsp;&nbsp;&nbsp;Code Contributions | &nbsp;&nbsp;Link to the relevant PR |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------- |
-| Screen recorder module and started my first tutorial, that is, waypoints tutorial                                                                                                          | https://github.com/Open-MSS/MSS/pull/1040                   |
+| Screen recorder module and started my first tutorial, that is, waypoints tutorial (PR was closed)                                                                                                         | https://github.com/Open-MSS/MSS/pull/1040                   |
 | Completed the waypoints tutorial and fixed screen recording problems                                                                                                                       | https://github.com/Open-MSS/MSS/pull/1067                   |
 | Optimized waypoints tutorial for Linux systems                                                                                                                                             | https://github.com/Open-MSS/MSS/pull/1074                   |
 | Created the web map service tutorials                                                                                                                                                      | https://github.com/Open-MSS/MSS/pull/1083                   |
