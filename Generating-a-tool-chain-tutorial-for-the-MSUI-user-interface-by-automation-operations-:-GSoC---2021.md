@@ -106,6 +106,7 @@ The following is a table for all the Pull Requests that I have requested into th
 | Completed KML overlay, Hexagon Control and Performance settings tutorial, fixed bugs                                                                                                       | https://github.com/Open-MSS/MSS/pull/1144                   |
 | Mscolab tutorial, text translation and text-to-speech feature for generating audios                                                                                                        | https://github.com/Open-MSS/MSS/pull/1162                   |
 |                                                                                                                                               Updated the documentation with tutorials.rst file and added some text files | https://github.com/Open-MSS/MSS/pull/1166 |
+| Added text files for kml, mscolab, wms and views tutorials | https://github.com/Open-MSS/MSS/pull/1170 |
 
 
 ## Final Outcomes
