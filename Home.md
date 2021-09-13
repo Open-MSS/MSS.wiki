@@ -33,14 +33,18 @@ Activities
 ------------
 
 # GSOC
+We will add further ideas to our [GSOC 2022 Ideas page](https://open-mss.github.io/develop/GSOC2022/ideas).
 
-## 2021 in preparations
-We try to apply with the [Python Summer of Code](https://python-gsoc.org/) on the next [Google Summer of Code](https://summerofcode.withgoogle.com/)
+## 2021 Projects completed
+[Two Projects](https://opensource.googleblog.com/2021/08/google-summer-of-code-2021-results-announced.html) were selected:
 
-We will add further ideas to our [GSOC 2021 Ideas page](https://open-mss.github.io/develop/GSOC2021/ideas).
+* [Hrithik Kumar Verma: Generating a tool chain tutorial for the MSUI user interface by automation operations : GSoC 2021](https://github.com/Open-MSS/MSS/wiki/Generating-a-tool-chain-tutorial-for-the-MSUI-user-interface-by-automation-operations-:-GSoC---2021)
+* [Aravind Murali: MSUI: UI Redesign GSOC 2021](https://github.com/Open-MSS/MSS/wiki/MSUI:-UI-Redesign---GSOC-2021)
 
 
-## 2020 Project completed
+
+
+## 2020 Projects completed
 [Two Projects](https://summerofcode.withgoogle.com/archive/2020/organizations/6706162411503616/) were selected:
 
 * [Aryan Gupta: Mission Support System : Enhance KML Support](https://github.com/Open-MSS/MSS/wiki/KML:-Enhance-KML-Support---GSoC-2020)
