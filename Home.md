@@ -33,7 +33,7 @@ Activities
 ------------
 
 # GSOC
-We will add further ideas to our [GSOC 2022 Ideas page](https://open-mss.github.io/develop/GSOC2022/ideas).
+We will add further ideas to our [GSOC Ideas page](https://open-mss.github.io/develop/GSOC/ideas).
 
 ## 2021 Projects completed
 [Two Projects](https://opensource.googleblog.com/2021/08/google-summer-of-code-2021-results-announced.html) were selected:
