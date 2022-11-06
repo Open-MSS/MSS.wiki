@@ -15,3 +15,6 @@
 
 ## Project Details
 
+The Mission Support System (or short MSS) is a piece of software that scientists and meteorologists use to plan atmospheric research flights. It is a tool that shows weather conditions and other parameters. The scientists place waypoints for research flights using various sets of forecast data from web map services. 
+
+The current topview canvas can only accomodate single flightpath on map. Sometimes, scientists need to compare multiple flightpaths, so my task is to plot multiple flightpaths. New dockwidget has been developed 
