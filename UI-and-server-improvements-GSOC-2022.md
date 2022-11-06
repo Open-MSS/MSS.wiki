@@ -60,4 +60,4 @@ Some suggestions to further improve the MSUI would be:
 
 I would like to thank my mentors - Jörn, Reimar, and Christian for their continuous support throughout my project. The communication was clear.
 
-I would also like to thank the PSF organization and the GSoC team for providing such a great opportunity to contribute to open source.
+I would also like to thank the PSF organization and the GSoC team for providing such a great opportunity to contribute to open source
