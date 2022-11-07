@@ -6,7 +6,7 @@
 
 **Sub-Organization**: Mission Support System
 
-**Mentors**: 
+**Mentors**: Jörn, Reimar, and Christian
 
 **Useful Links**:
 * [Proposal](https://docs.google.com/document/d/1lxg9N7-l0XnLxQfw846D-aAIQ26nC-ACPdDFH-rT3zo/edit)
@@ -25,7 +25,7 @@ I proposed a solution by developing a new dockwidget in topview, through which u
 
 #### Filter Flightpaths
 
-If flighttrack is unused for more than 30 dayd, then it will be moved to inactive list.
+If flighttrack is unused for more than 30 days, then it will be moved to inactive list.
 ![Screenshot from 2022-11-07 03-26-03](https://user-images.githubusercontent.com/72596619/200197307-58626279-a649-4557-a9d1-55bcc1da4f88.png)
 
 #### Mscolab Chat Improvements
