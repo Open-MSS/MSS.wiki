@@ -6,7 +6,7 @@
 
 **Sub-Organization**: Mission Support System
 
-**Mentors**: Jörn, Reimar, and Christian
+**Mentors**: Jörn, Reimar, and Sonja
 
 **Useful Links**:
 * [Proposal](https://docs.google.com/document/d/1lxg9N7-l0XnLxQfw846D-aAIQ26nC-ACPdDFH-rT3zo/edit)
@@ -58,6 +58,6 @@ Some suggestions to further improve the MSUI would be:
 
 ## Acknowledgements
 
-I would like to thank my mentors - Jörn, Reimar, and Christian for their continuous support throughout my project. The communication was clear.
+I would like to thank my mentors - Jörn, Reimar, and Sonja for their continuous support throughout my project. The communication was clear.
 
 I would also like to thank the PSF organization and the GSoC team for providing such a great opportunity to contribute to open source
