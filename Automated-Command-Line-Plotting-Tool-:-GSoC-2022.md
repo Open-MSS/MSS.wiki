@@ -8,7 +8,8 @@
 
 **Mentors** : Reimar Bauer, Jörn Ungermann, Christian Rolf, Sonja Gisinger
 
-You can see the project listed on GSoC website [here](https://summerofcode.withgoogle.com/programs/2022/projects/v3nOs3uY), my weekly blogs on python-gsoc website [here](https://blogs.python-gsoc.org/en/swsrktys-blog/) and my complete proposal [here](https://blogs.python-gsoc.org/media/proposals/GSoC_proposal_kXzduWp.pdf) !
+You can checkout my [project](https://summerofcode.withgoogle.com/programs/2022/projects/v3nOs3uY) listed on GSoC website, weekly [blogs](https://blogs.python-gsoc.org/en/swsrktys-blog/) on python-gsoc website and my complete
+[proposal](https://blogs.python-gsoc.org/media/proposals/GSoC_proposal_kXzduWp.pdf) !
 
 
 
@@ -67,7 +68,7 @@ This project has the following future scopes:
 
 After building the CLI tool, a GUI will be built and integrated with it. The user can enter the path to the config file and optionally enter custom parameters to overwrite default parameters, instead of passing arguments in the CLI tool. The GUI would contain a section to configure the set of layers, a dropdown to set time steps and text fields for the rest of the parameters. The GUI would reuse the parts of the refactored MSS GUI, which would lead into the next package. The GUI can be accessed as follows:
 
-mss autoplot --gui
+```msui autoplot --gui```
 
 This feature would also be integrated with MSS UI, where it would be added as a menu entry in the main menu to let the users access the GUI tool for automated plotting.
 
