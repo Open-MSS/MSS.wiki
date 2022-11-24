@@ -8,7 +8,7 @@
 
 **Mentors** : Reimar Bauer, Jörn Ungermann, Christian Rolf, Sonja Gisinger
 
-You can checkout my [project](https://summerofcode.withgoogle.com/programs/2022/projects/v3nOs3uY) listed on GSoC website, weekly [blogs](https://blogs.python-gsoc.org/en/swsrktys-blog/) on python-gsoc website and my complete
+You can checkout my weekly [blogs](https://blogs.python-gsoc.org/en/swsrktys-blog/) on python-gsoc website and my complete
 [proposal](https://blogs.python-gsoc.org/media/proposals/GSoC_proposal_kXzduWp.pdf) !
 
 
