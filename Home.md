@@ -34,6 +34,11 @@ Activities
 
 # GSOC
 We will add further ideas to our [GSOC Ideas page](https://open-mss.github.io/develop/GSOC/ideas).
+## 2022 Projects completed
+[Two Projects](https://opensource.googleblog.com/2022/05/GSoC-2022-Accepted-Contributor-Announced.html) were selected:
+
+* [Sreelakshmi Jayarajan: Automated Command Line Plotting Tool : GSoC 2022](https://github.com/Open-MSS/MSS/wiki/Automated-Command-Line-Plotting-Tool-:-GSoC-2022)
+* [Jatin Jain: UI and server improvements GSOC 2022](https://github.com/Open-MSS/MSS/wiki/UI-and-server-improvements-GSOC-2022)
 
 ## 2021 Projects completed
 [Two Projects](https://opensource.googleblog.com/2021/08/google-summer-of-code-2021-results-announced.html) were selected:
