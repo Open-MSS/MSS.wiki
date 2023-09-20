@@ -34,12 +34,17 @@ Activities
 
 # GSOC
 
+## 2024 
+We will add further ideas to our [GSOC Ideas page](https://open-mss.github.io/develop/GSOC/ideas).
+
 ## 2023 Projects
 [Two Projects](https://opensource.googleblog.com/2023/05/google-summer-of-code-2023-accepted-contributors-announced.html) were selected:
 
+- [Shubh Gaur: Mission Support System(MSS) : UI-improvements : GSOC 2023](https://github.com/Open-MSS/MSS/wiki/UI%E2%80%90improvements-GSOC-2023)
+- Nilupul Manodya: Mission Support System : Implement a SAML 2.0 service provider (SP) into mscolab : GSOC 2023
 
 
-We will add further ideas to our [GSOC Ideas page](https://open-mss.github.io/develop/GSOC/ideas).
+
 ## 2022 Projects completed
 [Two Projects](https://opensource.googleblog.com/2022/05/GSoC-2022-Accepted-Contributor-Announced.html) were selected:
 
