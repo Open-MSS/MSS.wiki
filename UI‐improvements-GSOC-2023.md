@@ -1,6 +1,6 @@
 ![GSoC 2021](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
 
-# Google Summer of Code' 22 Final Report
+# Google Summer of Code' 23 Final Report
 
 - **Name** - Shubh Gaur ([@sratslla](https://github.com/sratslla))
 - **Organisation** - [Python Software Foundation](https://www.python.org/psf/)
@@ -33,6 +33,8 @@ The goal of this project is to enhance the user interface of the fs_filepicker, 
 
 ### Summary:
 The idea behind this project is to store the open windows as well as the state of the windows within MSColab such that they are regenerated upon switching to the project. These layouts are tedious to re-create after shutting down the application. The user is able to store the current operation layout(what views are open and at what position) and when we come back to the operation later these layouts can be retrieved.
+
+## Note- After some discussion with [Joern](https://github.com/joernu76) the goals of the project were redefined. So there are some changes wrt to the project proposal.
 
 ### Aim:
 - Store the operation in a JSON variable which would contain its name position, screen number, and all the children's object details.
