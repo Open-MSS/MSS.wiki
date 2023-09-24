@@ -4,7 +4,7 @@
 
 - **Name** - Shubh Gaur ([@sratslla](https://github.com/sratslla))
 - **Organisation** - [Python Software Foundation](https://www.python.org/psf/)
-- **Sub-Organisation** - [Open-MSS](https://github.com/Open-MSS)
+- **Sub-Organisation** - [MSS](https://github.com/Open-MSS)
 - **Project** -  [UI‐improvements](https://summerofcode.withgoogle.com/programs/2023/projects/Fwp7HUHy)
 - **Proposal** - [View / Download](https://blogs.python-gsoc.org/media/proposals/Mission_Support_SystemMSS_ShubhGaur_2.pdf)
 
@@ -63,4 +63,4 @@ I plan on contributing significantly to the project after the GSoC period. Thing
 
 -----
 
-I am thankful to **Google**, **Python Software Foundation**, and **Open-MSS** for providing me with this excellent opportunity and the mentors, [Reimar Bauer](https://github.com/ReimarBauer), [Joern Ungermann](https://github.com/joernu76), [Sonja Gisinger](https://github.com/gisi90) and [Christian](https://github.com/matrss), who guided and helped me throughout the program.
+I am thankful to **Google**, **Python Software Foundation**, and **MSS** for providing me with this excellent opportunity and the mentors, [Reimar Bauer](https://github.com/ReimarBauer), [Joern Ungermann](https://github.com/joernu76), [Sonja Gisinger](https://github.com/gisi90) and [Christian](https://github.com/matrss), who guided and helped me throughout the program.
