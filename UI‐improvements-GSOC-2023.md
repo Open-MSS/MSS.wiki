@@ -63,4 +63,4 @@ I plan on contributing significantly to the project after the GSoC period. Thing
 
 -----
 
-I am thankful to **Google**, **Python Software Foundation**, and **MSS** for providing me with this excellent opportunity and the mentors, [Reimar Bauer](https://github.com/ReimarBauer), [Joern Ungermann](https://github.com/joernu76), [Sonja Gisinger](https://github.com/gisi90), [Matthias](https://github.com/matrss) and [Christian](https://github.com/crolf), who guided and helped me throughout the program.
+I am thankful to **Google**, **Python Software Foundation**, and **MSS** for providing me with this excellent opportunity and the mentors, [Reimar Bauer](https://github.com/ReimarBauer), [Joern Ungermann](https://github.com/joernu76), [Sonja Gisinger](https://github.com/gisi90), [Matthias Riße](https://github.com/matrss) and [Christian Rolf](https://github.com/crolf), who guided and helped me throughout the program.
