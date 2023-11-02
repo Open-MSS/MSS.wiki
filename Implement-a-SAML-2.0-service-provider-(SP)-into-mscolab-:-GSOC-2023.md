@@ -88,7 +88,7 @@ Important Lessons:
 
 ## Acknowledgments
 ---
-I want to express my deepest gratitude to my mentors [Reimar Bauer](https://www.linkedin.com/in/reimar-bauer-61a4a6a9/), [Matthias Riße](), [Jörn Ungermann](https://www.linkedin.com/in/joern-ungermann-2bb936/), [Christian Rolf](), and [Sonja Gisinger]() for their invaluable support and guidance throughout this project. Their expertise and encouragement were instrumental in overcoming challenges and achieving the project's objectives. Their timely feedback and insightful suggestions significantly contributed to the project's success.
+I want to express my deepest gratitude to my mentors [Reimar Bauer](https://www.linkedin.com/in/reimar-bauer-61a4a6a9/), [Matthias Riße](todo), [Jörn Ungermann](https://www.linkedin.com/in/joern-ungermann-2bb936/), [Christian Rolf](todo), and [Sonja Gisinger](todo) for their invaluable support and guidance throughout this project. Their expertise and encouragement were instrumental in overcoming challenges and achieving the project's objectives. Their timely feedback and insightful suggestions significantly contributed to the project's success.
 
 I also want to acknowledge Google for organizing  the [Google Summer of Code](https://summerofcode.withgoogle.com/)  program for providing me with this incredible opportunity. GSoC has been a transformative experience, allowing me to work on a real-world project, learn from experienced mentors, and contribute meaningfully to the open-source community. I also want to acknowledge the [Python Software Foundation](https://www.python.org/psf-landing/), the main organization of this GSoC project, for giving me the ability to work on this project
 
