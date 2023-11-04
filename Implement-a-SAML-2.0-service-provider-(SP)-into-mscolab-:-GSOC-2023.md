@@ -6,7 +6,7 @@
 
 **Sub-Organisation** : [Mission Support System (MSS)](https://open-mss.github.io/about/)
 
-**Mentors** : [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss), [Jörn Ungermann](https://github.com/joernu76), Christian Rolf, [Sonja Gisinger](https://github.com/gisi90)
+**Mentors** : [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss), [Jörn Ungermann](https://github.com/joernu76), [Christian Rolf](https://github.com/crolf), [Sonja Gisinger](https://github.com/gisi90)
 
 You can checkout my weekly [blogs](https://blogs.python-gsoc.org/en/nilupuls-blog/) on python-gsoc website and my 
 [proposal](https://blogs.python-gsoc.org/media/proposals/GSoC_Proposal_82t8RIM.pdf) !
@@ -46,7 +46,7 @@ The project is now at a functional state, allowing users to authenticate via SAM
 ## Demonstration
 ---
 
-A demo video covering important features of mscolab can be viewed [here]().
+A demo video covering important features of mscolab can be viewed [here](https://youtu.be/Y5zc0Az6Eso).
 
 ## Code Merges
 ---
@@ -83,7 +83,7 @@ While the core functionality is in place, a few tasks remain:
 
 ## Acknowledgments
 ---
-I want to express my deepest gratitude to my mentors [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss), [Jörn Ungermann](https://github.com/joernu76), Christian Rolf, and [Sonja Gisinger](https://github.com/gisi90) for their invaluable support and guidance throughout this project. Their expertise and encouragement were instrumental in overcoming challenges and achieving the project's objectives. Their timely feedback and insightful suggestions significantly contributed to the project's success.
+I want to express my deepest gratitude to my mentors [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss), [Jörn Ungermann](https://github.com/joernu76), [Christian Rolf](https://github.com/crolf), and [Sonja Gisinger](https://github.com/gisi90) for their invaluable support and guidance throughout this project. Their expertise and encouragement were instrumental in overcoming challenges and achieving the project's objectives. Their timely feedback and insightful suggestions significantly contributed to the project's success.
 
 I also want to acknowledge Google for organizing  the [Google Summer of Code](https://summerofcode.withgoogle.com/)  program for providing me with this incredible opportunity. GSoC has been a transformative experience, allowing me to work on a real-world project, learn from experienced mentors, and contribute meaningfully to the open-source community. I also want to acknowledge the [Python Software Foundation](https://www.python.org/psf-landing/), the main organization of this GSoC project, for giving me the ability to work on this project.
 
