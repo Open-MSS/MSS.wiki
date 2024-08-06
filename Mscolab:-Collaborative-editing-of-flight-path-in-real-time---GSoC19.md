@@ -20,7 +20,7 @@ Full proposal can be viewed [here](https://docs.google.com/document/d/1m3WYNbzC0
 
 User documentation can be found [here](https://docs.google.com/document/d/1TKanCW7kgNS9Qy1pQZd_Ovt8zZ6tH2RkOJkl2nM1qvs/edit?usp=sharing).
 
-Developer documentation, containing design of mscolab can be found [here](https://docs.google.com/document/d/1TKanCW7kgNS9Qy1pQZd_Ovt8zZ6tH2RkOJkl2nM1qvs/edit?usp=sharing).
+Developer documentation, containing design of mscolab can be found [here](https://docs.google.com/document/d/1_wZ4N1MLISk_146hZ7D0pxD0met6oiP40o6k5x0ZXcU/edit?usp=sharing).
 
 Both the documentation will be shifted to [mss' rtfd docs](https://mss.readthedocs.io/) when mscolab is prepared for a stable release with mss.
 
