@@ -34,8 +34,17 @@ Activities
 
 # GSOC
 
-## 2024 
+## 2025
 We will add further ideas to our [GSOC Ideas page](https://open-mss.github.io/develop/GSOC/ideas).
+
+## 2024 Projects
+In 2024 our Mentors selected [three Projects](https://opensource.googleblog.com/2024/05/google-summer-of-code-2024-accepted-contributors-announced.html):
+
+- [Aryan Gupta: (MSS) msui: Improve MSUI : GSOC2024](https://github.com/Open-MSS/MSS/wiki/Aryan-Gupta:-(MSS)-msui:-Improve-MSUI-:-GSOC2024)
+- [Preetam Sundar Das: MISSION SUPPORT SYSTEM(MSS): GUI FOR AUTOMATED PLOTTING : GSOC2024](https://github.com/Open-MSS/MSS/wiki/Preetam-Sundar-Das:-MISSION-SUPPORT-SYSTEM(MSS):-GUI-FOR-AUTOMATED-PLOTTING-:-GSOC2024)
+- [Rohit Prasad: Mission Support System: Improve multiple flightpath docking widget : GSOC2024](https://github.com/Open-MSS/MSS/wiki/Rohit-Prasad:-Mission-Support-System:-Improve-multiple-flightpath-docking-widget-:-GSOC2024)
+
+
 
 ## 2023 Projects
 [Two Projects](https://opensource.googleblog.com/2023/05/google-summer-of-code-2023-accepted-contributors-announced.html) were selected:
