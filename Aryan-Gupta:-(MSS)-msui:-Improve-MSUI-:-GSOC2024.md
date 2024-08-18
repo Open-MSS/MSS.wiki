@@ -7,7 +7,10 @@
 - **Sub-Organisation** - [MSS](https://github.com/Open-MSS)
 - **Mentors** -  [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss)
 - **Project** -  [Improve MSUI](https://summerofcode.withgoogle.com/programs/2024/projects/oqIslN07)
-- You can checkout my weekly [blogs](https://social.python-gsoc.org/@aryan) on Mastodon and my complete [proposal](https://docs.google.com/document/d/1ze1vrtJJtRoCmyCh5KegrJpK9E0DHYa6ll44NJ5M3OY/edit?usp=sharing) !
+- You can checkout my weekly [blogs](https://social.python-gsoc.org/@aryan) on Mastodon and my complete [proposal](https://docs.google.com/document/d/1ze1vrtJJtRoCmyCh5KegrJpK9E0DHYa6ll44NJ5M3OY/edit?usp=sharing)!
+- **Description** - This project aims to significantly enhance the user interface of the Mission Support System - MSUI - by implementing a comprehensive set of usability and functionality improvements, tailored to streamline user interaction and optimize the overall user experience.
+
+
 
 -----
 
@@ -53,7 +56,7 @@ The goal is to enhance the existing chat system within MSColab by introducing th
 
 ## Acknowledgements
 
-
+work in progress
 
 
 
