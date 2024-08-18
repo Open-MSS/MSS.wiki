@@ -24,7 +24,28 @@ The feature enhances MSColab by allowing users to upload custom profile images, 
 
 -----
 
-## Feature 2: Visualize Concurrent Users in an Operation
+## Feature 2: Real-Time tracking of active users in an operation
+
+While working on an operation, a feature that helps to visualize the number of users simultaneously working on an operation in real-time allows users to quickly and easily see the level of collaboration happening on an operation at that given time.
+
+
+<img width="739" alt="Screenshot 2024-08-18 at 1 21 55 PM" src="https://github.com/user-attachments/assets/b4001a9a-f7ad-470f-854f-b97c5e733e6f">
+
+### Pull Requests:
+* https://github.com/Open-MSS/MSS/pull/2437
+
+
+-----
+
+## Feature 3: Improve MSColab Chat
+
+The goal is to enhance the existing chat system within MSColab by introducing the following enhancements-
+* Create a separate channel for service messages to improve readability by preventing them from interfering with regular chat messages.
+* Show user profile images alongside their names in the collaborator list.
+* Overlay a green dot on active users' profile image in the collaborator list to visually indicate their current activity status.
+* More detailed service messages: Service messages to specify what changes was made by a collaborator in the flight-track - "waypoint {num} moved", "deleted waypoint {num}", "inserted a new waypoint", "created hexagon", "deleted waypoints x-y".
+
+<img width="1069" alt="Screenshot 2024-08-18 at 1 32 38 PM" src="https://github.com/user-attachments/assets/73f76c4f-0862-4603-a693-604585f65722">
 
 
 
