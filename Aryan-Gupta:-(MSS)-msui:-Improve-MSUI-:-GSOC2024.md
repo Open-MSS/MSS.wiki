@@ -10,17 +10,24 @@
 - You can checkout my weekly [blogs](https://social.python-gsoc.org/@aryan) on Mastodon and my complete [proposal](https://docs.google.com/document/d/1ze1vrtJJtRoCmyCh5KegrJpK9E0DHYa6ll44NJ5M3OY/edit?usp=sharing)!
 
 -----
-## Description
+## Project Goals
 
-This project aims to significantly enhance the user interface of the Mission Support System - MSUI - by implementing a comprehensive set of usability and functionality improvements, tailored to streamline user interaction and optimize the overall user experience.
+The primary goal of this project was to enhance the user interface of Mission Support System - MSUI. The focus was on implementing usability and functionality improvements to optimize user interactions and overall user experience.
 
 -----
+# Features Implemented
 
 ## Feature 1: Custom Profile Images
 
 The feature enhances MSColab by allowing users to upload custom profile images, replacing generic initials used during login and chat interactions. This update not only personalizes user accounts but also improves the visual interaction within the platform. By substituting text initial default profile image with personal images, the feature fosters a sense of individuality and enhances user engagement. It contributes significantly to the platform’s aesthetics and usability, making MSColab more engaging and visually appealing.
 
 <img width="648" alt="Screenshot 2024-08-18 at 12 58 44 PM" src="https://github.com/user-attachments/assets/8a6f77ad-84e1-4497-9efd-391f204089fa">
+
+### Code Highlights:
+* Integrated binary data handling within the User model to store images initially.
+* Transitioned to storing the relative paths of images in the database to improve efficiency.
+* Implemented image upload functionality within the UI, allowing users to select and upload images from their system.
+* Developed a centralized file management system to handle uploads, reducing redundancy and enhancing maintainability.
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2405
@@ -31,9 +38,13 @@ The feature enhances MSColab by allowing users to upload custom profile images, 
 
 ## Feature 2: Real-Time tracking of active users in an operation
 
-While working on an operation, a feature that helps to visualize the number of users simultaneously working on an operation in real-time allows users to quickly and easily see the level of collaboration happening on an operation at that given time.
+Developed a real-time system to show how many users are actively working on the selected operation, promoting a more collaborative environment.
 
 <img width="734" alt="Screenshot 2024-08-18 at 1 37 32 PM" src="https://github.com/user-attachments/assets/f3f957e7-d3ce-4e2b-8031-28cb6be070e8">
+
+### Code Highlights:
+* Implemented user tracking using Socket.IO, allowing real-time updates when users join or leave an operation.
+* Developed UI component to display the active user count dynamically.
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2437
@@ -43,7 +54,7 @@ While working on an operation, a feature that helps to visualize the number of u
 
 ## Feature 3: Improve MSColab Chat
 
-The goal is to enhance the existing chat system within MSColab by introducing the following enhancements-
+The goal was to enhance the existing chat system within MSColab by introducing the following enhancements -
 * Create a separate channel for service messages to improve readability by preventing them from interfering with regular chat messages.
 * Show user profile images alongside their names in the collaborator list.
 * Overlay a green dot on active users' profile image in the collaborator list to visually indicate their current activity status.
