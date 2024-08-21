@@ -70,7 +70,7 @@ The goal was to enhance the existing chat system within MSColab by introducing t
 
 ## Acknowledgements
 
-I would like to sincerely thank my mentors, **Reimar Bauer** and **Matthias Ribe**, for their constant support and guidance throughout the program. Their patience in addressing even my smallest doubts, along with their help in teaching me some industry level coding practices to write good and efficient code, have been invaluable to my growth.
+I would like to sincerely thank my mentors, **Reimar Bauer** and **Matthias Riße**, for their constant support and guidance throughout the program. Their patience in addressing even my smallest doubts, along with their help in teaching me some industry level coding practices to write good and efficient code, have been invaluable to my growth.
 
 I would also like to express my gratitude to **Google** and the **Python Software Foundation** for giving me the opportunity to participate in this incredible program.
 
