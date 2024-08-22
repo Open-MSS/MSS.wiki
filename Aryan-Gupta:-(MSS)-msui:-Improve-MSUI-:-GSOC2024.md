@@ -7,7 +7,7 @@
 - **Sub-Organisation** - [MSS](https://github.com/Open-MSS)
 - **Mentors** -  [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss)
 - **Project** -  [Improve MSUI](https://summerofcode.withgoogle.com/programs/2024/projects/oqIslN07)
-- **Project Branch - [GSOC2024-AryanGupta](https://github.com/Open-MSS/MSS/tree/GSOC2024-AryanGupta)
+- **Project Branch** - [GSOC2024-AryanGupta](https://github.com/Open-MSS/MSS/tree/GSOC2024-AryanGupta)
 - You can checkout my weekly [blogs](https://social.python-gsoc.org/@aryan) on Mastodon and my complete [proposal](https://docs.google.com/document/d/1ze1vrtJJtRoCmyCh5KegrJpK9E0DHYa6ll44NJ5M3OY/edit?usp=sharing)!
 
 -----
