@@ -7,6 +7,7 @@
 - **Sub-Organisation** - [MSS](https://github.com/Open-MSS)
 - **Mentors** -  [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss)
 - **Project** -  [Improve MSUI](https://summerofcode.withgoogle.com/programs/2024/projects/oqIslN07)
+- **Project Branch - [GSOC2024-AryanGupta](https://github.com/Open-MSS/MSS/tree/GSOC2024-AryanGupta)
 - You can checkout my weekly [blogs](https://social.python-gsoc.org/@aryan) on Mastodon and my complete [proposal](https://docs.google.com/document/d/1ze1vrtJJtRoCmyCh5KegrJpK9E0DHYa6ll44NJ5M3OY/edit?usp=sharing)!
 
 -----
@@ -15,9 +16,9 @@
 The primary goal of this project was to enhance the user interface of Mission Support System - MSUI. The focus was on implementing usability and functionality improvements to optimize user interactions and overall user experience.
 
 -----
-# Features Implemented
+## Features Implemented
 
-## Feature 1: Custom Profile Images
+## Feature 1: Custom Profile Images (Merged)
 
 The feature enhances MSColab by allowing users to upload custom profile images, replacing generic initials used during login and chat interactions. This update not only personalizes user accounts but also improves the visual interaction within the platform. By substituting text initial default profile image with personal images, the feature fosters a sense of individuality and enhances user engagement. It contributes significantly to the platform’s aesthetics and usability, making MSColab more engaging and visually appealing.
 
@@ -36,7 +37,7 @@ The feature enhances MSColab by allowing users to upload custom profile images, 
 
 -----
 
-## Feature 2: Real-Time tracking of active users in an operation
+## Feature 2: Real-Time tracking of active users in an operation  (Merged)
 
 Developed a real-time system to show how many users are actively working on the selected operation, promoting a more collaborative environment.
 
