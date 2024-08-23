@@ -30,6 +30,9 @@ The feature enhances MSColab by allowing users to upload custom profile images, 
 * Implemented image upload functionality within the UI, allowing users to select and upload images from their system.
 * Developed a centralized file management system to handle uploads, reducing redundancy and enhancing maintainability.
 
+### Video Demonstration:
+https://fz-juelich.sciebo.de/s/m8c6paLApNpK83W/download#.mp4
+
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2405
 * https://github.com/Open-MSS/MSS/pull/2436
@@ -47,6 +50,9 @@ Developed a real-time system to show how many users are actively working on the 
 * Implemented user tracking using Socket.IO, allowing real-time updates when users join or leave an operation.
 * Developed UI component to display the active user count dynamically.
 
+### Video Demonstration
+* https://fz-juelich.sciebo.de/s/EseQWbwe40a9FLQ/download#.mp4
+
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2437
 
@@ -62,6 +68,9 @@ The goal was to enhance the existing chat system within MSColab by introducing t
 * More detailed service messages: Service messages to specify what changes was made by a collaborator in the flight-track - "waypoint {num} moved", "deleted waypoint {num}", "inserted a new waypoint", "created hexagon", "deleted waypoints x-y".
 
 <img width="1069" alt="Screenshot 2024-08-18 at 1 32 38 PM" src="https://github.com/user-attachments/assets/73f76c4f-0862-4603-a693-604585f65722">
+
+### Video Demonstration
+* https://fz-juelich.sciebo.de/s/OxQl62jqqbslbRm/download#.mp4
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2453
