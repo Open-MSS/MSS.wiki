@@ -18,7 +18,7 @@ The primary goal of this project was to enhance the user interface of Mission Su
 -----
 ## Features Implemented
 
-## Feature 1: Custom Profile Images (Merged)
+## Feature 1: Custom Profile Images
 
 The feature enhances MSColab by allowing users to upload custom profile images, replacing generic initials used during login and chat interactions. This update not only personalizes user accounts but also improves the visual interaction within the platform. By substituting text initial default profile image with personal images, the feature fosters a sense of individuality and enhances user engagement. It contributes significantly to the platform’s aesthetics and usability, making MSColab more engaging and visually appealing.
 
@@ -40,7 +40,7 @@ https://fz-juelich.sciebo.de/s/m8c6paLApNpK83W/download#.mp4
 
 -----
 
-## Feature 2: Real-Time tracking of active users in an operation  (Merged)
+## Feature 2: Real-Time tracking of active users in an operation
 
 Developed a real-time system to show how many users are actively working on the selected operation, promoting a more collaborative environment.
 
