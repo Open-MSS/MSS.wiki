@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/a3800ee5-4ea7-46aa-860f-325ed76cea34)
 
 # Google Summer of Code' 24 Final Report
-* Name - Rohit Prasad Gupta([@rohit2p](https://github.com/rohit2p))
+* Name - Rohit Prasad ([@rohit2p](https://github.com/rohit2p))
 * Organisation - [Python Software Foundation](https://www.python.org/psf/)
 * Sub-Organisation - [MSS](https://github.com/Open-MSS)
 * Mentors - [Joern Ungermann](https://github.com/joernu76), [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss)
