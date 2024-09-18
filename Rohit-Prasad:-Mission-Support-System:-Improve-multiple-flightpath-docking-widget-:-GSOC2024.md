@@ -45,8 +45,38 @@ The new custom color palette addresses this issue by offering a set of distinct,
 ![image](https://github.com/user-attachments/assets/c4349f43-6e75-4e0c-8a07-6fa59b41c7f5)
 
 ### Pull Requests:
-https://github.com/Open-MSS/MSS/pull/2428
+* https://github.com/Open-MSS/MSS/pull/2428
+* https://github.com/Open-MSS/MSS/pull/2471 (tests)
 
 ***
+## Feature 3: Enhanced Flight Track Control and Customization In the Multiple Flightpath Docking Widget
 
+In the Multiple Flightpath Docking Widget, I introduced several key features to enhance control and customization of flight tracks:
 
+* **Select/Deselect All Checkbox:** I added two checkboxes that allow users to quickly select or deselect all flight tracks or operations with a single click, excluding the currently active flight track/operation. This feature improves efficiency, especially when working with multiple tracks at once.
+
+* **Line Thickness Control:** Users can adjust the thickness of the flight track lines, with a default value set to 2.00.
+
+* **Line Style Selection:** A dropdown menu enables users to choose between different line styles, including dashed, dotted, and dash-dot. The default style is solid, but it automatically changes based on user preference, allowing for more personalized visualization.
+
+* **Line Transparency Adjustment:** This feature allows users to control the transparency of flight track lines. The default is set to 100% opacity, but users can reduce it for better visibility when multiple tracks overlap.
+
+![image](https://github.com/user-attachments/assets/cbed1c9a-d017-4199-a5d7-0328ca86e83f)
+### Pull Requests:
+* https://github.com/Open-MSS/MSS/pull/2428
+* https://github.com/Open-MSS/MSS/pull/2471 (tests)
+
+***
+## Feature 4: Automatic Distinct Color Selection
+
+Previously, when creating new flight tracks in the Multiple Flightpath Docking Widget, the default color was always blue. Since the widget allows for plotting multiple flight tracks simultaneously, this often led to confusion in distinguishing between tracks. To solve this, I implemented an automatic distinct color selection feature.
+
+Now, whenever a new flight track or operation is created, it is automatically assigned a different color from a predefined list of RGB color tuples. This ensures that each flight track is visually distinct, eliminating the confusion caused by multiple tracks sharing the same color.
+
+The mechanism also prevents color repetition, ensuring that no two flight tracks have the same color. If all the colors in the list are used, a reset mechanism is triggered, allowing the color assignment to begin again without causing overlaps.
+
+![image](https://github.com/user-attachments/assets/8c3081ed-78a3-49e8-bc6b-b3ff0877f245)
+
+### Pull Requests:
+* https://github.com/Open-MSS/MSS/pull/2428
+* https://github.com/Open-MSS/MSS/pull/2471 (tests)
