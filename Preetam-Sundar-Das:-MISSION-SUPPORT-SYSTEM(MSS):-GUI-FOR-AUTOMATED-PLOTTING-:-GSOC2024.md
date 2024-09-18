@@ -1,1 +1,59 @@
-TBD
+# GUI for Automated Plotting: GSoC 2024 Final Report
+
+* **Name:** Preetam Sundar Das  
+* **Organisation:** Python Software Foundation  
+* **Sub-organisation:** Mission Support System  
+* **Mentors:** Sreelakshmi Jayarajan, Reimar Bauer, Matthias Riße  
+* **Proposal Link:** [Link to Proposal](https://drive.google.com/file/d/15MkGTm5qbdti5iUtYIT_K3zk-T_VxiwO/view?usp=sharing)  
+* **Project Size:** Large (350 Hours)  
+* **GSoC Branch:** [GSOC2024-PreetamSundarDas](https://github.com/Open-MSS/MSS/tree/GSOC2024-PreetamSundarDas)  
+* **Weekly Blogs:** [Mastodon Blogs link](https://social.python-gsoc.org/@jets_psd)
+
+## Description
+
+The Mission Support System (MSS) is a software developed by scientists in the field of atmospheric science. It aims to simplify the planning of scientific flights, where atmospheric parameters are measured. Research aircrafts carry comprehensive scientific payloads with data acquisition instruments from various companies and research institutions. Measuring parameters such as the chemical composition of trace gases, temperature, or aerosol particle characteristics is crucial for understanding atmospheric processes, climate change, and ozone hole recovery.
+
+This project involves developing the **Autoplot Docking Widget**, designed to enhance user interaction with an existing CLI tool for downloading plots from servers. Integrated into multiple views (Top View, Side View, and Linear View), the widget allows users to create or upload JSON configuration files for current or future plot downloads.
+
+Users can configure settings through the MSUI, upload configurations into the widget, and make adjustments. The widget ensures consistency by updating the MSUI based on loaded configurations and replicating changes across the application. It also provides options to set start and end times, along with time intervals for plot downloads.
+
+## Features Implemented
+
+The Autoplot Docking Widget includes several components:
+
+- **Select Configuration File:** Upload a pre-existing JSON file to the widget, make changes, download, or use it as needed.
+- **Tree Widgets:** 
+  - **Left Tree Widget:** Configure parameters such as Flight, Map Sections, Vertical, Filename, Initial Time, and Valid Time.
+  - **Right Tree Widget:** Configure parameters such as URL, Layer, Style, Level, Start Time, End Time, and Interval.
+- **Three Combo Boxes:** Configure start time, end time, and time interval.
+- **Download Plots:** Directly download plots based on widget configurations and save them in the default JSON file.
+- **Update/Create Configuration File:** Update a pre-existing JSON file or create a new one based on current configurations.
+
+### Some Video Tutorials
+
+*Link to video tutorials here.*
+
+## Pull Requests
+
+| S.No | Description                                                                                              | Link to PR                                                    |
+|------|----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+| 1    | Creation of the GUI                                                                                     | [Link to PR](https://github.com/Open-MSS/MSS/pull/2414)      |
+| 2    | Complete integration of the widget, update MSUI based on configurations, download plots implemented, enhancements of the CLI tool | [Link to PR](https://github.com/Open-MSS/MSS/pull/2464)      |
+
+## Final Results
+
+- Direct access to the Autoplot Docking Widget integrated with all three views.
+- Configurations can be added, updated, or removed in the tree widgets with immediate reflection in the MSUI.
+- Pre-existing configuration files can be uploaded in JSON format for modifications or downloading.
+- Plots can be downloaded directly using the download plots button.
+- New configuration files can be created or existing files updated.
+- A user-friendly approach to store or download configurations.
+
+## Challenges Encountered
+
+A significant challenge was updating the MSUI based on current configurations, requiring a thorough review of `wms control.py` and `top view.py` files. This exploration was time-consuming but provided valuable insights into the codebase. Integrating the docking widget with the MSUI was initially difficult due to my unfamiliarity with the concept. Another issue was the high level of interconnection between methods, which limited reusability. However, this tight coupling was necessary for certain functionalities, and I drew inspiration from these methods to design similar functionalities where applicable. The guidance and support from my mentors was really helpful to overcome these challenges.
+
+## Future Scope
+
+* Currently, the Autoplot Docking Widget supports configurations for only one layer from one URL. Future improvements could include support for multilayering and multiple WMS servers. 
+* Now the start times and end times are not stored in the json file. This may be further added to make it more convenient for the user.
