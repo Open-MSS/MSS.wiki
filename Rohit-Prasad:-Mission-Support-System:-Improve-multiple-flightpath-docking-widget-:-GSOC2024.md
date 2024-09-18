@@ -36,4 +36,17 @@ Additionally, QSettings is used to store and restore the user’s preferences. T
 * https://github.com/Open-MSS/MSS/pull/2471 (tests)
 
 ***
+## Feature 2: Custom Color Palette
+
+I introduced a new custom color palette to improve the user experience when selecting colors for flight tracks, etc. Previously, the MSS application relied on the default PyQt color picker, which provided a wide range of colors but lacked distinct and easily distinguishable options. Many of the colors were too similar, making it difficult to differentiate between multiple flight paths.
+
+The new custom color palette addresses this issue by offering a set of distinct, visually separated colors. In addition to improving functionality, the color picker now features a more minimalist and modern design, enhancing the overall aesthetics of the application. This is implemented in different widgets such as option widget of Topview and sideview also in multiple flightpath docking widget.
+
+![image](https://github.com/user-attachments/assets/c4349f43-6e75-4e0c-8a07-6fa59b41c7f5)
+
+### Pull Requests:
+https://github.com/Open-MSS/MSS/pull/2428
+
+***
+
 
