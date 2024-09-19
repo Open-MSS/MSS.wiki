@@ -5,7 +5,7 @@
 * Name - Rohit Prasad ([@rohit2p](https://github.com/rohit2p))
 * Organisation - [Python Software Foundation](https://www.python.org/psf/)
 * Sub-Organisation - [MSS](https://github.com/Open-MSS)
-* Mentors - [Joern Ungermann](https://github.com/joernu76), [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss)
+* Mentors - [Joern Ungermann](https://github.com/joernu76), [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss), [Christian Rolf](https://github.com/crolf) and [Sreelakshmi Jayarajan](https://github.com/swsrkty)
 * Project - [Mission Support System: Improve multiple flightpath docking widget](https://summerofcode.withgoogle.com/programs/2024/projects/etUuDPva)
 * Project Branch - [GSOC2024-RohitPrasad](https://github.com/Open-MSS/MSS/tree/GSOC2024-RohitPrasad)
 * You can checkout my weekly [blogs](https://social.python-gsoc.org/@Rohit) on Mastodon and my complete [proposal](https://docs.google.com/document/d/1-uEnEgYV0VA1ZybVwoiTTNGhQct-lpG0c4VTXzu34Es/edit?usp=sharing)!
@@ -130,6 +130,15 @@ The filtered data is then sent directly to the Multiple Flightpath Docking Widge
 
 I plan to continue contributing to the MSS project beyond the GSoC period. Specifically, I will focus on refining and improving the features I’ve developed:
 
-* Feature 7: Clickable Legend and Annotations on the Plot – While the clickable legend and annotation feature is functional, there are some bugs that need to be addressed to ensure smoother interaction and better performance. I’ll work on fixing these issues to make the feature more robust.
+* **Feature 7: Clickable Legend and Annotations on the Plot** – While the clickable legend and annotation feature is functional, there are some bugs that need to be addressed to ensure smoother interaction and better performance. I’ll work on fixing these issues to make the feature more robust.
 
-* Feature 8: Regex Filtering System for MSColab Operations – My future work will involve fully integrating the regex filtering system. This includes connecting the main window with the Multiple Flightpath Docking Widget and ensuring the filtered operations are properly sent from the main window to the docking widget for a seamless user experience.
+* **Feature 8: Regex Filtering System for MSColab Operations** – My future work will involve fully integrating the regex filtering system. This includes connecting the main window with the Multiple Flightpath Docking Widget and ensuring the filtered operations are properly sent from the main window to the docking widget for a seamless user experience.
+
+***
+## Acknowledgments
+
+I would like to extend my deepest thanks to my mentors [Joern Ungermann](https://github.com/joernu76), [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss), [Christian Rolf](https://github.com/crolf) and [Sreelakshmi Jayarajan](https://github.com/swsrkty) for their guidance and support throughout this journey. Their feedback on my code and their willingness to help whenever I got stuck made all the difference. I’ve learned so much this summer—from mastering Git to communicating effectively with my mentors, planning my days, and reading and understanding other people's code to writing. It’s been an incredible experience.
+
+The most important lesson I take away from this is that no matter how challenging or stuck you may feel, if you remain consistent, ask for help, and really put in the effort, you will figure it out. Looking back now, it feels rewarding to have pushed through.
+
+I’d also like to thank the [Python Software Foundation](https://www.python.org/psf/) and the [Mission Support System](https://github.com/Open-MSS/MSS/issues) for providing this amazing opportunity, and [Google Summer of Code](https://summerofcode.withgoogle.com/) for organizing such a fantastic program.
