@@ -68,3 +68,9 @@ The Autoplot Docking Widget includes several components:
 
 - Currently, the Autoplot Docking Widget supports configurations for only one layer from one URL. Future improvements could include support for multilayering and multiple WMS servers. 
 - Start times and end times are not currently stored in the JSON file. This may be further added to make it more convenient for users.
+
+
+## Acknowledgements:
+
+I would like to express my deep gratitude to my mentors, Sreelakshmi Jayarajan, Reimar Bauer, and Matthias Riße, for their unwavering support, patience, and guidance throughout the course of this project. Their insights and expertise were invaluable in helping me navigate through challenges and ensuring the successful completion of the project.I am also thankful to the Python Software Foundation and the Mission Support System sub-organization for giving me the opportunity to work on this exciting project. The experience has not only strengthened my technical skills but also taught me the importance of collaboration, persistence, and adaptability in a real-world software development environment.
+Lastly, I extend my gratitude to the Google for organising this Google Summer of Code programme and providing this incredible platform and opportunity. GSoC has been a transformative experience, and I am thankful for the chance to contribute to open-source software while growing as a developer. This program has been a key motivator, and I look forward to applying the skills and knowledge I gained through future contributions to the community.
