@@ -124,3 +124,12 @@ The filtered data is then sent directly to the Multiple Flightpath Docking Widge
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2457
+
+***
+## Future Works
+
+I plan to continue contributing to the MSS project beyond the GSoC period. Specifically, I will focus on refining and improving the features I’ve developed:
+
+* Feature 7: Clickable Legend and Annotations on the Plot – While the clickable legend and annotation feature is functional, there are some bugs that need to be addressed to ensure smoother interaction and better performance. I’ll work on fixing these issues to make the feature more robust.
+
+* Feature 8: Regex Filtering System for MSColab Operations – My future work will involve fully integrating the regex filtering system. This includes connecting the main window with the Multiple Flightpath Docking Widget and ensuring the filtered operations are properly sent from the main window to the docking widget for a seamless user experience.
