@@ -1,8 +1,8 @@
 # GUI for Automated Plotting: GSoC 2024 Final Report
 
 * **Name:** Preetam Sundar Das  
-* **Organisation:** Python Software Foundation  
-* **Sub-organisation:** Mission Support System  
+* **Organization:** Python Software Foundation  
+* **Sub-organization:** Mission Support System  
 * **Mentors:** Sreelakshmi Jayarajan, Reimar Bauer, Matthias Riße  
 * **Proposal Link:** [Link to Proposal](https://drive.google.com/file/d/15MkGTm5qbdti5iUtYIT_K3zk-T_VxiwO/view?usp=sharing)  
 * **Project Size:** Large (350 Hours)  
@@ -11,7 +11,7 @@
 
 ## Description
 
-The Mission Support System (MSS) is a software developed by scientists in the field of atmospheric science. It aims to simplify the planning of scientific flights, where atmospheric parameters are measured. Research aircrafts carry comprehensive scientific payloads with data acquisition instruments from various companies and research institutions. Measuring parameters such as the chemical composition of trace gases, temperature, or aerosol particle characteristics is crucial for understanding atmospheric processes, climate change, and ozone hole recovery.
+The Mission Support System (MSS) is a software developed by scientists in the field of atmospheric science. It aims to simplify the planning of scientific flights, where atmospheric parameters are measured. Research aircraft carry comprehensive scientific payloads with data acquisition instruments from various companies and research institutions. Measuring parameters such as the chemical composition of trace gases, temperature, or aerosol particle characteristics is crucial for understanding atmospheric processes, climate change, and ozone hole recovery.
 
 This project involves developing the **Autoplot Docking Widget**, designed to enhance user interaction with an existing CLI tool for downloading plots from servers. Integrated into multiple views (Top View, Side View, and Linear View), the widget allows users to create or upload JSON configuration files for current or future plot downloads.
 
@@ -20,6 +20,7 @@ Users can configure settings through the MSUI, upload configurations into the wi
 ## Features Implemented
 
 The Autoplot Docking Widget includes several components:
+![Autoplot Dockwidget](https://github.com/user-attachments/assets/fa2f6192-d600-4658-852d-83c46444e27d)
 
 - **Select Configuration File:** Upload a pre-existing JSON file to the widget, make changes, download, or use it as needed.
 - **Tree Widgets:** 
@@ -51,9 +52,9 @@ The Autoplot Docking Widget includes several components:
 
 ## Challenges Encountered
 
-A significant challenge was updating the MSUI based on current configurations, requiring a thorough review of `wms control.py` and `top view.py` files. This exploration was time-consuming but provided valuable insights into the codebase. Integrating the docking widget with the MSUI was initially difficult due to my unfamiliarity with the concept. Another issue was the high level of interconnection between methods, which limited reusability. However, this tight coupling was necessary for certain functionalities, and I drew inspiration from these methods to design similar functionalities where applicable. The guidance and support from my mentors was really helpful to overcome these challenges.
+A significant challenge was updating the MSUI based on current configurations, requiring a thorough review of `wms control.py` and `top view.py` files. This exploration was time-consuming but provided valuable insights into the codebase. Integrating the docking widget with the MSUI was initially difficult due to my unfamiliarity with the concept. Another issue was the high level of interconnection between methods, which limited reusability. However, this tight coupling was necessary for certain functionalities, and I drew inspiration from these methods to design similar functionalities where applicable. The guidance and support from my mentors were really helpful in overcoming these challenges.
 
 ## Future Scope
 
-* Currently, the Autoplot Docking Widget supports configurations for only one layer from one URL. Future improvements could include support for multilayering and multiple WMS servers. 
-* Now the start times and end times are not stored in the json file. This may be further added to make it more convenient for the user.
+- Currently, the Autoplot Docking Widget supports configurations for only one layer from one URL. Future improvements could include support for multilayering and multiple WMS servers. 
+- Start times and end times are not currently stored in the JSON file. This may be further added to make it more convenient for users.
