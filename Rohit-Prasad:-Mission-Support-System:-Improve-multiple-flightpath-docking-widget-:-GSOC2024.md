@@ -89,3 +89,38 @@ I resolved this issue by implementing a more intuitive behavior. Now, the button
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2428
+
+***
+## Feature 6: Legend Integration
+
+Previously, the Multiple Flightpath Docking Widget did not have a legend to help users easily identify flight tracks and their properties. I implemented a comprehensive legend that displays key details about each flight track or operation, such as the flight track name, its corresponding color, and the selected line style.
+
+The legend only shows the checked, non-active flight tracks, ensuring it remains uncluttered and focused on relevant operations. It was implemented using Matplotlib, allowing for seamless inclusion in printouts and SVG exports of the plot, providing a visually consistent experience across different formats.
+
+![image](https://github.com/user-attachments/assets/65ce856e-2602-406f-b3f5-79953caca6a2)
+### Pull Requests:
+* https://github.com/Open-MSS/MSS/pull/2485
+
+***
+## Feature 7: Clickable Legend and Annotations on the Plot
+
+Building on the previously implemented legend feature, I introduced clickable functionality to the legend, allowing for dynamic interaction. This enhancement enables users to click on a flight track's entry in the legend, which opens a Qt input box where they can enter a custom label. The input label then replaces the flight track's name in the legend.
+
+Additionally, this label is used to annotate the corresponding flight track line on the plot, with an arrow pointing to the line to visually link the annotation and the track. If no custom label is provided, the default flight track or operation name is used as the annotation. Their is a toggle to enable annotation on the plot only if its checked then the annotation will plot on the map.
+
+![image](https://github.com/user-attachments/assets/f451945f-f696-4a16-b65b-5dc4198d4638)
+
+### Pull Requests:
+* https://github.com/Open-MSS/MSS/pull/2513
+
+***
+## Feature 8: Regex Filtering System for MSColab Operations
+
+While MSS already had a category-based filtering system to manage MSColab operations, it lacked flexibility in more complex filtering scenarios. To address this, I implemented a regex-based filtering system. This feature allows users to apply regular expressions to filter MSColab operations more effectively, giving them fine-grained control over the operations they want to display.
+
+The filtered data is then sent directly to the Multiple Flightpath Docking Widget, ensuring that only the relevant operations are shown. 
+
+![image](https://github.com/user-attachments/assets/c5abf119-6658-4c72-b079-0163ec4ad0e1)
+
+### Pull Requests:
+* https://github.com/Open-MSS/MSS/pull/2457
