@@ -59,7 +59,10 @@ The Autoplot Docking Widget includes several components:
 
 ## Challenges Encountered
 
-A significant challenge was updating the MSUI based on current configurations, requiring a thorough review of `wms control.py` and `top view.py` files. This exploration was time-consuming but provided valuable insights into the codebase. Integrating the docking widget with the MSUI was initially difficult due to my unfamiliarity with the concept. Another issue was the high level of interconnection between methods, which limited reusability. However, this tight coupling was necessary for certain functionalities, and I drew inspiration from these methods to design similar functionalities where applicable. The guidance and support from my mentors were really helpful in overcoming these challenges.
+* A significant challenge was updating the MSUI based on current configurations, which required a thorough review of the wms_control.py and top_view.py files.This review process was time-consuming but provided valuable insights into the codebase and its implementations.
+* Initially, integrating the docking widget with the MSUI was difficult due to my unfamiliarity with the concept. But later I got a good hold of this concept.
+* Another challenge was the high level of interconnection between methods, which limited the reusability of certain functions.However, this tight coupling was necessary for specific functionalities, and I drew inspiration from these methods to design similar functionalities where applicable.The guidance and support from my mentors were instrumental in helping me overcome these challenges.
+
 
 ## Future Scope
 
