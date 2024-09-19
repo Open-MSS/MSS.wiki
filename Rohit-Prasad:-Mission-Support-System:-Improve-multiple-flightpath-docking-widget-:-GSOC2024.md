@@ -80,3 +80,12 @@ The mechanism also prevents color repetition, ensuring that no two flight tracks
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2428
 * https://github.com/Open-MSS/MSS/pull/2471 (tests)
+***
+## Feature 5: Fix the Multiple Flightpath Docking Widget UI
+
+In the previous implementation, users were unable to change the line style of the active flight track via the docking widget—this functionality was restricted to the Top View Option Widget. However, when users attempted to change the active flight track's line style through the docking widget, the UI would hide and unhide buttons without any clear feedback, leading to confusion.
+
+I resolved this issue by implementing a more intuitive behavior. Now, the buttons in the docking widget are automatically disabled for the active flight track, making them unclickable. Additionally, a clear message is displayed to inform users that the line style for the active flight track can only be modified via the Top View Option Widget. This ensures that users understand why the controls are disabled and guides them to the correct location for making changes, improving both functionality and user experience.
+
+### Pull Requests:
+* https://github.com/Open-MSS/MSS/pull/2428
