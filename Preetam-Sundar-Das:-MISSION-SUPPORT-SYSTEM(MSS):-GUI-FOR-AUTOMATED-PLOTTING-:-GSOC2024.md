@@ -9,6 +9,13 @@
 * **GSoC Branch:** [GSOC2024-PreetamSundarDas](https://github.com/Open-MSS/MSS/tree/GSOC2024-PreetamSundarDas)  
 * **Weekly Blogs:** [Mastodon Blogs link](https://social.python-gsoc.org/@jets_psd)
 
+## Project Goals:
+* Develop the Autoplot Docking Widget, a graphical interface to enhance user interaction with the existing CLI tool in the Mission Support System (MSS).
+* Allow users to create, upload, and modify JSON configuration files for current or future plot downloads.
+* Integrate the widget into multiple views, such as Top View, Side View, and Linear View, for seamless operation within MSS.
+* Enable customization of plot settings such as start and end times, and time intervals for data downloads.
+* Offer the ability to directly download plots from the widget, streamlining the process for scientists and researchers.
+
 ## Description
 
 The Mission Support System (MSS) is a software developed by scientists in the field of atmospheric science. It aims to simplify the planning of scientific flights, where atmospheric parameters are measured. Research aircraft carry comprehensive scientific payloads with data acquisition instruments from various companies and research institutions. Measuring parameters such as the chemical composition of trace gases, temperature, or aerosol particle characteristics is crucial for understanding atmospheric processes, climate change, and ozone hole recovery.
