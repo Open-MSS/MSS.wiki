@@ -33,7 +33,7 @@ Additionally, QSettings is used to store and restore the user’s preferences. T
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2407
-* https://github.com/Open-MSS/MSS/pull/2471 (tests)
+* https://github.com/Open-MSS/MSS/pull/2471
 
 ***
 ## Feature 2: Custom Color Palette
@@ -46,7 +46,7 @@ The new custom color palette addresses this issue by offering a set of distinct,
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2428
-* https://github.com/Open-MSS/MSS/pull/2471 (tests)
+* https://github.com/Open-MSS/MSS/pull/2471
 
 ***
 ## Feature 3: Enhanced Flight Track Control and Customization In the Multiple Flightpath Docking Widget
@@ -64,7 +64,7 @@ In the Multiple Flightpath Docking Widget, I introduced several key features to 
 ![image](https://github.com/user-attachments/assets/cbed1c9a-d017-4199-a5d7-0328ca86e83f)
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2428
-* https://github.com/Open-MSS/MSS/pull/2471 (tests)
+* https://github.com/Open-MSS/MSS/pull/2471
 
 ***
 ## Feature 4: Automatic Distinct Color Selection
@@ -79,7 +79,7 @@ The mechanism also prevents color repetition, ensuring that no two flight tracks
 
 ### Pull Requests:
 * https://github.com/Open-MSS/MSS/pull/2428
-* https://github.com/Open-MSS/MSS/pull/2471 (tests)
+* https://github.com/Open-MSS/MSS/pull/2471
 ***
 ## Feature 5: Fix the Multiple Flightpath Docking Widget UI
 
