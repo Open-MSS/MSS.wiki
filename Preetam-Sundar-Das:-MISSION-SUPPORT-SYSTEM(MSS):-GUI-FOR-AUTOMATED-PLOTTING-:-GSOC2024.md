@@ -31,8 +31,8 @@ The Autoplot Docking Widget includes several components:
 
 - **Select Configuration File:** Upload a pre-existing JSON file to the widget, make changes, download, or use it as needed.
 - **Tree Widgets:** 
-  - **Left Tree Widget:** Configure parameters such as Flight, Map Sections, Vertical, Filename, Initial Time, and Valid Time.
-  - **Right Tree Widget:** Configure parameters such as URL, Layer, Style, Level, Start Time, End Time, and Interval.
+  - **Left Tree Widget:** Configure parameters namely: Flight, Map Sections, Vertical, Filename, Initial Time, and Valid Time.
+  - **Right Tree Widget:** Configure parameters namely: URL, Layer, Style, Level, Start Time, End Time, and Interval.
 - **Three Combo Boxes:** Configure start time, end time, and time interval.
 - **Download Plots:** Directly download plots based on widget configurations and save them in the default JSON file.
 - **Update/Create Configuration File:** Update a pre-existing JSON file or create a new one based on current configurations.
@@ -50,12 +50,14 @@ The Autoplot Docking Widget includes several components:
 
 ## Final Results
 
-- Direct access to the Autoplot Docking Widget integrated with all three views.
-- Configurations can be added, updated, or removed in the tree widgets with immediate reflection in the MSUI.
+- The user can directly access the Autoplot Docking Widget, which is integrated with all three views. Configurations can be added, updated, or removed in the tree widgets with immediate reflection in the MSUI.
 - Pre-existing configuration files can be uploaded in JSON format for modifications or downloading.
-- Plots can be downloaded directly using the download plots button.
-- New configuration files can be created or existing files updated.
-- A user-friendly approach to store or download configurations.
+- New configuration files can be created, or existing files updated.
+- Plots can be downloaded directly using the "Download Plots" button. Three use cases are implemented:
+  - Download the plots directly as configured in the uploaded JSON file.
+  - Download the plots using a valid time.
+  - Download the plots from a specific start time to a specific end time, with a time interval.
+  - Download the plots with or without flight and filename.
 
 ## Challenges Encountered
 
