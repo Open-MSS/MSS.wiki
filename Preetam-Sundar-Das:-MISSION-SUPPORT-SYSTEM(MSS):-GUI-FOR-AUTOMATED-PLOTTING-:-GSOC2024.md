@@ -37,9 +37,18 @@ The Autoplot Docking Widget includes several components:
 - **Download Plots:** Directly download plots based on widget configurations and save them in the default JSON file.
 - **Update/Create Configuration File:** Update a pre-existing JSON file or create a new one based on current configurations.
 
-### Some Video Tutorials
+## Some Video Tutorials
 
-*Link to video tutorials here.*
+#### Video 1: Making Configurations in the Top View (All Possibilities) and Storing in the JSON File (Creating and Updating)
+[Watch here](https://fz-juelich.sciebo.de/s/D3Ho1doD654exWG)
+#### Video 2: Showing Top View and Side View Together to Demonstrate the Simultaneous Changes
+[Watch here](https://fz-juelich.sciebo.de/s/d5Vi47UKDA4IQ0J)
+#### Video 3: Demonstrating Downloading the Plots Based on a Valid Time
+[Watch here](https://fz-juelich.sciebo.de/s/01XaxbU6ahFRYSw)
+#### Video 4: Demonstration of Downloading the Plots from a Start Time to End Time
+[Watch here](https://fz-juelich.sciebo.de/s/7FO9Sj2JVg1qdTK)
+#### Video 5: Uploading the JSON File, Making Changes in It, and Updating the JSON File
+[Watch here](https://fz-juelich.sciebo.de/s/MFfdj9NTxc5AMOk)
 
 ## Pull Requests
 
