@@ -59,14 +59,30 @@ The Autoplot Docking Widget includes several components:
 
 ## Final Results
 
-- The user can directly access the Autoplot Docking Widget, which is integrated with all three views. Configurations can be added, updated, or removed in the tree widgets with immediate reflection in the MSUI.
-- Pre-existing configuration files can be uploaded in JSON format for modifications or downloading.
-- New configuration files can be created, or existing files updated.
-- Plots can be downloaded directly using the "Download Plots" button. Three use cases are implemented:
-  - Download the plots directly as configured in the uploaded JSON file.
-  - Download the plots using a valid time.
-  - Download the plots from a specific start time to a specific end time, with a time interval.
-  - Download the plots with or without flight and filename.
+The Autoplot Docking Widget is a PyQt5-based project designed to extend the functionality of the mssautoplot Command Line Interface (CLI), offering users a more intuitive and interactive experience. This widget introduces a comprehensive Graphical User Interface (GUI) that simplifies the process of downloading plots based on user-defined configurations. By integrating seamlessly into the existing Mission Support System (MSS) Software, the docking widget enhances usability by allowing users to interact with their plot settings in a visual, user-friendly manner.
+The Autoplot Docking Widget brings additional features and flexibility, empowering users to manage and customize their plot downloads with ease. The widget is accessible across all the three views—Top View, Side View, and Linear View—ensuring that users can configure their plots from any perspective that suits their workflow.
+
+The final implementation provides the following key features:
+
+### 1. Easy Access and Real-time Updates
+- Users can directly access the **Autoplot Docking Widget** through the MSS UI, with support for all three views.
+- Configurations for automated plotting can be easily added, updated, or removed through the **Tree Widgets**, and these changes are immediately reflected in the MSUI, providing real-time updates for the users.
+
+### 2. Updating and creating the pre-existing and New Configuration Files
+- Pre-existing configuration files can be uploaded in **JSON format** to the widget. These files can be used for modifying configurations or directly downloading plots.
+- Users can also create new configuration files or update existing ones using the widget, allowing for full flexibility in managing automated plotting settings.
+
+### 3. Download Plots
+The **Download Plots** feature offers users multiple options to tailor the plot downloads according to their requirements. The following use cases have been implemented:
+
+- **Download directly from the uploaded JSON configuration**: Users can download plots exactly as configured in the JSON file without any additional modifications.
+  
+- **Download plots using a valid time**: Users can choose a valid time for the plots, enabling quick and efficient downloads based on predefined times.
+
+- **Download plots from a specific start time to an end time with a time interval**: This feature allows users to download plots over a specified time range with specified time intervals, ensuring precise control over the plotting frequency.
+
+- **Download plots with or without flight and filename**: Users can choose to download plots that either include or exclude flight tracks and filenames, providing further customization based on specific needs.
+
 
 ## Challenges Encountered
 
