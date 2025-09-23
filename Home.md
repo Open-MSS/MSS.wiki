@@ -38,7 +38,7 @@ We will add further ideas to our [GSOC Ideas page](https://open-mss.github.io/de
 ## 2025 Project
 In 2025 our Mentors selected [one Project](https://opensource.googleblog.com/2025/05/gsoc-2025-we-have-our-contributors.html):
 
-- [Annapurna Gupta: Mission support system : View Layout and Storing : GSOC2025]
+- [Annapurna Gupta: Mission support system : View Layout and Storing : GSOC2025](https://github.com/Open-MSS/MSS/wiki/Annapurna-Gupta:-Mission-support-system-:-View-Layout-and-Storing-:-GSOC2025)
 
 
 ## 2024 Projects
