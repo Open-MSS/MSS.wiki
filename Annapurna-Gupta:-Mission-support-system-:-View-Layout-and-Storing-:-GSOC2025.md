@@ -107,8 +107,8 @@ This implementation makes collaboration easier by ensuring that all users in an 
 It is functional, but due to time constraints, it was not merged before the end of GSoC.  
 
 ### Known Limitations
-- Naming conflicts are not fully resolved.    
-- Additionally, there are some bugs that need to be fixed, and further modifications are required.
+- Naming conflicts are not fully resolved. 
+- Additionally, there are some bugs that need to be fixed, and further modifications are required in manage views like to user socket to update.
 
 This feature will be merged and refined in future iterations.  
 
