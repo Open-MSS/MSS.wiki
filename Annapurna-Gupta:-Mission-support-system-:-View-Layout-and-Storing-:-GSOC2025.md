@@ -2,13 +2,13 @@
 
 # Google Summer of Code' 25 Final Report.
 
-- **Name** - Annapurna Gupta ([@annapurna-gupta](https://https://github.com/annapurna-gupta))
+- **Name** - Annapurna Gupta ([@annapurna-gupta](https://github.com/annapurna-gupta))
 - **Organisation** - [Python Software Foundation](https://www.python.org/psf/)
 - **Sub-Organisation** - [MSS](https://github.com/Open-MSS)
-- **Mentors** -  [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss) and [ Sreelakshmi Jayarajan](https://github.com/sreelakshmi-bruno)
+- **Mentors** -  [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss) and [Sreelakshmi Jayarajan](https://github.com/swsrkty)
 - **Project** -  [View Layout and Restoring](https://summerofcode.withgoogle.com/programs/2025/projects/S1B9yVQW)
 - **Project Branch** - [GSOC2025-AnnapurnaGupta](https://github.com/Open-MSS/MSS/tree/GSOC2025-AnnapurnaGupta)
-- You can checkout my weekly [blogs](https://mastodon.social/@AnnapurnaGupta) on Mastodon and my complete [proposal](https://docs.google.com/document/d/1ZC180SXTQ11VreqTnfYQ3U4QMFMmp7ekI1zAEUWUWVA/edit?usp=sharing)!
+- You can check out my weekly blogs on Mastodon (e.g., [week 1](https://mastodon.social/@AnnapurnaGupta/114863792524042339)) on my profile [AnnapurnaGupta](https://mastodon.social/@AnnapurnaGupta) and my complete [proposal](https://docs.google.com/document/d/1ZC180SXTQ11VreqTnfYQ3U4QMFMmp7ekI1zAEUWUWVA/edit?usp=sharing)!
 
 -----
 ## Project Goals
@@ -64,13 +64,13 @@ When `restore_views` is enabled, the functionality goes beyond simply restoring 
 This implementation introduces the ability to share views within an operation with **members of the operation**. This feature allows users to collaborate by making their custom views available to other participants in the same operation. To support this, a **Share Views** section has been added to MSUI, along with a **Manage Views** option in the operation dropdown menu.  
 
 
-<img width="357" height="147" alt="Screenshot from 2025-09-29 01-13-40" src="https://github.com/user-attachments/assets/0b74cbc1-1c7c-4cea-8c20-4b9776cf4dbe" />
+<img width="357" height="147" alt="share View section in MSUI with a view selected to share" src="https://github.com/user-attachments/assets/0b74cbc1-1c7c-4cea-8c20-4b9776cf4dbe" />
 
-<img width="151" height="179" alt="Screenshot from 2025-09-28 20-42-05" src="https://github.com/user-attachments/assets/96b1efe3-4e9b-44cb-93f4-15414992bf53" />
+<img width="151" height="179" alt="Operation dropdown menu with Manage Views option" src="https://github.com/user-attachments/assets/96b1efe3-4e9b-44cb-93f4-15414992bf53" />
 
 When you click **Manage Views**, a widget opens that shows two sections: one for **Shared views** in the operation, and another for your **currently opened views**. From here, user can select and apply views that have already been shared.  
 
-<img width="550" height="600" alt="image" src="https://github.com/user-attachments/assets/391729f6-e622-4a51-a53c-617ad223f570" />
+<img width="550" height="600" alt="Manage Views widget showing shared and open views" src="https://github.com/user-attachments/assets/391729f6-e622-4a51-a53c-617ad223f570" />
 
 
 ### How Sharing Works
@@ -98,19 +98,15 @@ Once views are shared in an operation, any user can open the **Manage Views** wi
 This implementation makes collaboration easier by ensuring that all users in an operation can access and apply shared view configurations without having to recreate them manually.  
 
 ### Pull Request:
-* https://github.com/Open-MSS/MSS/pull/2893 [open]
+* https://github.com/Open-MSS/MSS/pull/2893 [Merged]
 
 ***
-## Unmerged Code
+## Future Works
+  
+- There are some bugs that need to be fixed, and further modifications are required in manage views widget.
+- Tests need to be added for the third implementation.
 
-**Feature 3: Sharing Views in an Operation** has been implemented but is still under review.  
-It is functional, but due to time constraints, it was not merged before the end of GSoC.  
-
-### Known Limitations
-- Naming conflicts are not fully resolved. 
-- Additionally, there are some bugs that need to be fixed, and further modifications are required in manage views like to user socket to update.
-
-This feature will be merged and refined in future iterations.  
+This will be done in future iterations.  
 
 ***
 ## Community Consultation
