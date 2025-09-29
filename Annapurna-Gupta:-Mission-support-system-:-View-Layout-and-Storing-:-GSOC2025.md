@@ -1,6 +1,6 @@
 ![GSoC 2025](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
 
-# Google Summer of Code' 25 Final Report
+# Google Summer of Code' 25 Final Report.
 
 - **Name** - Annapurna Gupta ([@annapurna-gupta](https://https://github.com/annapurna-gupta))
 - **Organisation** - [Python Software Foundation](https://www.python.org/psf/)
