@@ -5,7 +5,7 @@
 - **Name** - Annapurna Gupta ([@annapurna-gupta](https://github.com/annapurna-gupta))
 - **Organisation** - [Python Software Foundation](https://www.python.org/psf/)
 - **Sub-Organisation** - [MSS](https://github.com/Open-MSS)
-- **Mentors** -  [Reimar Bauer](https://github.com/ReimarBauer) and [Matthias Riße](https://github.com/matrss) and [Sreelakshmi Jayarajan](https://github.com/swsrkty)
+- **Mentors** -  [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss), and [Sreelakshmi Jayarajan](https://github.com/swsrkty)
 - **Project** -  [View Layout and Restoring](https://summerofcode.withgoogle.com/programs/2025/projects/S1B9yVQW)
 - **Project Branch** - [GSOC2025-AnnapurnaGupta](https://github.com/Open-MSS/MSS/tree/GSOC2025-AnnapurnaGupta)
 - You can check out my weekly blogs on Mastodon (e.g., [week 1](https://mastodon.social/@AnnapurnaGupta/114863792524042339)) on my profile [AnnapurnaGupta](https://mastodon.social/@AnnapurnaGupta) and my complete [proposal](https://docs.google.com/document/d/1ZC180SXTQ11VreqTnfYQ3U4QMFMmp7ekI1zAEUWUWVA/edit?usp=sharing)!
@@ -104,7 +104,7 @@ This implementation makes collaboration easier by ensuring that all users in an 
 ## Future Works
   
 - There are some bugs that need to be fixed, and further modifications are required in manage views widget.
-- Tests need to be added for the third implementation.
+- Tests need to be written for the third implementation
 
 This will be done in future iterations.  
 
@@ -119,7 +119,7 @@ This will be done in future iterations.
 ***
 ## Acknowledgments
 
-I am deeply grateful to my mentors [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss) and [Sreelakshmi Jayarajan](https://github.com/swsrkty) for their constant support, guidance, and willingness to help whenever I was stuck. Without their reviews, feedback, guidance, this project would not have been a success.
+I am deeply grateful to my mentors [Reimar Bauer](https://github.com/ReimarBauer), [Matthias Riße](https://github.com/matrss) and [Sreelakshmi Jayarajan](https://github.com/swsrkty) for their constant support, guidance, and willingness to help whenever I was stuck. Without their reviews, feedback, and guidance, this project would not have been a success.
 
 Over the past three months, I have learned that persistence is key — there will be times when things feel difficult, but consistent effort and determination make all the difference. I also realized the importance of communication, while it is good to ask for help when facing challenges, it is equally important to first give your best attempt.
 
