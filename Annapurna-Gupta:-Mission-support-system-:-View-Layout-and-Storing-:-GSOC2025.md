@@ -107,8 +107,7 @@ This implementation makes collaboration easier by ensuring that all users in an 
 It is functional, but due to time constraints, it was not merged before the end of GSoC.  
 
 ### Known Limitations
-- Naming conflicts are not fully resolved.  
-- Some UI refinements are pending.  
+- Naming conflicts are not fully resolved.    
 - Additionally, there are some bugs that need to be fixed, and further modifications are required.
 
 This feature will be merged and refined in future iterations.  
